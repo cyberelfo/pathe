@@ -19,17 +19,6 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003684/poster/lg/1/movie&uuid=4D9E2835-6B94-41B7-9A78-FAAEDA957F08"
   },
-  "gooische-vrouwen-2-56771": {
-    "title": "Gooische vrouwen 2",
-    "slug": "gooische-vrouwen-2-56771",
-    "releaseAt": "2026-11-19",
-    "genres": [
-      "Comedy",
-      "Drama",
-      "Romance"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003721/poster/lg/2/movie&uuid=9E0A5004-593B-46B6-9150-6AF473BBCB29"
-  },
   "ramayana-55571": {
     "title": "Ramayana",
     "slug": "ramayana-55571",
@@ -41,6 +30,16 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003669/poster/lg/5/movie&uuid=B5987CBF-408B-4EBE-8408-7A4B7DB048E1"
   },
+  "sense-and-sensibility-50672": {
+    "title": "Sense and Sensibility",
+    "slug": "sense-and-sensibility-50672",
+    "releaseAt": "2026-10-15",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003165/poster/lg/3/movie&uuid=274A5F3F-D8F5-44A0-AFC4-37EC4654A63C"
+  },
   "are-we-alone-56163": {
     "title": "Are We Alone?",
     "slug": "are-we-alone-56163",
@@ -49,6 +48,26 @@
       "Documentary"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003699/poster/lg/3/movie&uuid=7A9A9EF8-1641-4901-B19A-F7FDF6434B4A"
+  },
+  "spinoza-54541": {
+    "title": "Spinoza",
+    "slug": "spinoza-54541",
+    "releaseAt": "2026-11-19",
+    "genres": [
+      "Drama"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003489/poster/lg/1/movie&uuid=854956FA-F3D9-40B4-ACBE-6FE656138E6F"
+  },
+  "bumba-het-circusorkest-54613": {
+    "title": "Bumba: Het Circusorkest",
+    "slug": "bumba-het-circusorkest-54613",
+    "releaseAt": "2026-09-09",
+    "genres": [
+      "Family film",
+      "Fantasy",
+      "Kids film"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003504/poster/lg/11/movie&uuid=535D530E-521A-47A7-90CC-4ABDA4570874"
   },
   "gooische-vrouwen-44098": {
     "title": "Gooische Vrouwen",
@@ -60,24 +79,45 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00002450/poster/lg/5/movie&uuid=093E2E3A-2801-4E14-A14F-08D43356FCAF"
   },
-  "spinoza-54541": {
-    "title": "Spinoza",
-    "slug": "spinoza-54541",
+  "gooische-vrouwen-2-56771": {
+    "title": "Gooische vrouwen 2",
+    "slug": "gooische-vrouwen-2-56771",
     "releaseAt": "2026-11-19",
     "genres": [
-      "Drama"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003489/poster/lg/1/movie&uuid=854956FA-F3D9-40B4-ACBE-6FE656138E6F"
-  },
-  "sense-and-sensibility-50672": {
-    "title": "Sense and Sensibility",
-    "slug": "sense-and-sensibility-50672",
-    "releaseAt": "2026-10-15",
-    "genres": [
+      "Comedy",
       "Drama",
       "Romance"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003165/poster/lg/3/movie&uuid=274A5F3F-D8F5-44A0-AFC4-37EC4654A63C"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003721/poster/lg/2/movie&uuid=9E0A5004-593B-46B6-9150-6AF473BBCB29"
+  },
+  "pressure-51722": {
+    "title": "Pressure",
+    "slug": "pressure-51722",
+    "releaseAt": "2026-09-10",
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003304/poster/lg/2/movie&uuid=FF7F7EE0-5620-4BB4-8EEA-852FB577A1B5"
+  },
+  "dikkie-dik-en-de-verdwenen-knuffel-re-release-52704": {
+    "title": "Dikkie Dik en de verdwenen knuffel (re-release)",
+    "slug": "dikkie-dik-en-de-verdwenen-knuffel-re-release-52704",
+    "releaseAt": "2026-06-24",
+    "genres": [
+      "Animation",
+      "Kids film"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003418/poster/lg/3/movie&uuid=DFB6181D-EC15-49E9-95E8-91B721C35A4F"
+  },
+  "fjord-55511": {
+    "title": "Fjord",
+    "slug": "fjord-55511",
+    "releaseAt": "2026-12-03",
+    "genres": [
+      "Drama"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003656/poster/lg/2/movie&uuid=04AE3CB1-EA18-4C6B-891C-590C41C208F2"
   },
   "george-michael-the-faith-tour-54969": {
     "title": "George Michael - The Faith Tour",
@@ -88,26 +128,6 @@
       "Music"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003554/poster/lg/2/movie&uuid=8A4B9D96-462C-4A2C-B19D-E74FAEDC8586"
-  },
-  "cakallarla-dans-8-sututgart-cikarmasi-57040": {
-    "title": "\u00c7akallarla Dans 8: Sututgart \u00c7ikarmasi",
-    "slug": "cakallarla-dans-8-sututgart-cikarmasi-57040",
-    "releaseAt": "2026-11-19",
-    "genres": [
-      "Comedy"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003745/poster/lg/1/movie&uuid=EB943FA9-3343-4249-A22D-9B7751FCF4AB"
-  },
-  "catli-2-56154": {
-    "title": "\u00c7atli 2",
-    "slug": "catli-2-56154",
-    "releaseAt": "2026-10-29",
-    "genres": [
-      "Biopic",
-      "Crime",
-      "Drama"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003698/poster/lg/1/movie&uuid=4137D0F4-7101-405F-A5AC-EFF4F615762C"
   },
   "130-jaar-film-in-den-haag-filmsterritis-57035": {
     "title": "130 jaar film in Den Haag: Filmsterritis",
@@ -183,6 +203,15 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003723/poster/lg/2/movie&uuid=7D0387D4-CD59-40E7-A29A-333CBE0696C9"
   },
+  "ask-tesadufleri-sever-3-57155": {
+    "title": "Ask Tesad\u00fcfleri Sever 3",
+    "slug": "ask-tesadufleri-sever-3-57155",
+    "releaseAt": "2026-11-03",
+    "genres": [
+      "Drama"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003755/poster/lg/1/movie&uuid=E2BF4366-9E76-49E5-90CE-66368B2B77A9"
+  },
   "ballet-la-bayadere-52960": {
     "title": "Ballet: La Bayadere",
     "slug": "ballet-la-bayadere-52960",
@@ -222,16 +251,25 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003728/poster/lg/1/movie&uuid=F6C8E275-980A-44D8-8AA2-C807C98A0CB6"
   },
-  "bumba-het-circusorkest-54613": {
-    "title": "Bumba: Het Circusorkest",
-    "slug": "bumba-het-circusorkest-54613",
-    "releaseAt": "2026-09-09",
+  "cakallarla-dans-8-sututgart-cikarmasi-57040": {
+    "title": "\u00c7akallarla Dans 8: Sututgart \u00c7ikarmasi",
+    "slug": "cakallarla-dans-8-sututgart-cikarmasi-57040",
+    "releaseAt": "2026-11-19",
     "genres": [
-      "Family film",
-      "Fantasy",
-      "Kids film"
+      "Comedy"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003504/poster/lg/11/movie&uuid=535D530E-521A-47A7-90CC-4ABDA4570874"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003745/poster/lg/1/movie&uuid=EB943FA9-3343-4249-A22D-9B7751FCF4AB"
+  },
+  "catli-2-56154": {
+    "title": "\u00c7atli 2",
+    "slug": "catli-2-56154",
+    "releaseAt": "2026-10-29",
+    "genres": [
+      "Biopic",
+      "Crime",
+      "Drama"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003698/poster/lg/1/movie&uuid=4137D0F4-7101-405F-A5AC-EFF4F615762C"
   },
   "coldplace-tribute-to-coldplay-parachutes-tour-50872": {
     "title": "Coldplace - Tribute to Coldplay Parachutes Tour",
@@ -242,20 +280,10 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003199/poster/lg/13/movie&uuid=29FC10BE-0298-42C3-A814-E33CF284E40D"
   },
-  "dikkie-dik-en-de-verdwenen-knuffel-re-release-52704": {
-    "title": "Dikkie Dik en de verdwenen knuffel (re-release)",
-    "slug": "dikkie-dik-en-de-verdwenen-knuffel-re-release-52704",
-    "releaseAt": "2026-06-24",
-    "genres": [
-      "Animation",
-      "Kids film"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003418/poster/lg/3/movie&uuid=DFB6181D-EC15-49E9-95E8-91B721C35A4F"
-  },
   "dune-double-bill-38059": {
     "title": "Dune Double Bill",
     "slug": "dune-double-bill-38059",
-    "releaseAt": "2024-02-27",
+    "releaseAt": "2026-12-10",
     "genres": [
       "Action",
       "Adventure"
@@ -265,12 +293,12 @@
   "dune-double-bill-imax-38058": {
     "title": "Dune Double Bill IMAX",
     "slug": "dune-double-bill-imax-38058",
-    "releaseAt": "2024-02-27",
+    "releaseAt": "2026-12-10",
     "genres": [
       "Action",
       "Adventure"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00001757/poster/lg/10/movie&uuid=FC2D8E2B-AA0C-422E-8819-DCEE1E919A23"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00001757/poster/lg/11/movie&uuid=55974843-8EDD-4C9B-AD2A-5EE0D1D33328"
   },
   "dune-part-three-49620": {
     "title": "Dune: Part Three",
@@ -282,15 +310,6 @@
       "Science Fiction"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003041/poster/lg/2/movie&uuid=6E4D02D3-E979-4926-BAB4-B40BD767CC42"
-  },
-  "fjord-55511": {
-    "title": "Fjord",
-    "slug": "fjord-55511",
-    "releaseAt": "2026-12-03",
-    "genres": [
-      "Drama"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003656/poster/lg/2/movie&uuid=04AE3CB1-EA18-4C6B-891C-590C41C208F2"
   },
   "het-nederlands-filmorkest-maestro-del-cinema-57077": {
     "title": "Het Nederlands Filmorkest - Maestro del Cinema",
@@ -453,16 +472,6 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003683/poster/lg/1/movie&uuid=C6881DF7-0C46-4790-95B8-616FB9A7F2FA"
   },
-  "pressure-51722": {
-    "title": "Pressure",
-    "slug": "pressure-51722",
-    "releaseAt": "2026-09-10",
-    "genres": [
-      "Drama",
-      "War"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003304/poster/lg/2/movie&uuid=FF7F7EE0-5620-4BB4-8EEA-852FB577A1B5"
-  },
   "puur-de-nijs-ode-aan-rob-de-nijs-52143": {
     "title": "PUUR DE NIJS \u2013 Ode aan Rob de Nijs",
     "slug": "puur-de-nijs-ode-aan-rob-de-nijs-52143",
@@ -472,15 +481,15 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003354/poster/lg/1/movie&uuid=805E1F40-11B5-4943-AE69-E18644B235A3"
   },
-  "saint-nicholas-secret-letter-57131": {
-    "title": "Saint Nicholas: Secret Letter",
-    "slug": "saint-nicholas-secret-letter-57131",
+  "saint-nicholas-and-the-lost-letter-57131": {
+    "title": "Saint Nicholas and the Lost Letter",
+    "slug": "saint-nicholas-and-the-lost-letter-57131",
     "releaseAt": "2026-12-03",
     "genres": [
-      "Comedy",
-      "Family film"
+      "Family film",
+      "Romance"
     ],
-    "posterUrl": null
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003753/poster/lg/1/movie&uuid=4853CFC6-F67B-4B72-9414-D64A21A6AF3A"
   },
   "sound-sessions-olivia-dean-the-art-of-loving-53424": {
     "title": "Sound Sessions: Olivia Dean - The Art of Loving",
