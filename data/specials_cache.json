@@ -40,6 +40,27 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003669/poster/lg/5/movie&uuid=B5987CBF-408B-4EBE-8408-7A4B7DB048E1"
   },
+  "arthur-christmas-56773": {
+    "title": "Arthur Christmas",
+    "slug": "arthur-christmas-56773",
+    "releaseAt": "2026-11-30",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Romance"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003723/poster/lg/2/movie&uuid=7D0387D4-CD59-40E7-A29A-333CBE0696C9"
+  },
+  "sense-and-sensibility-50672": {
+    "title": "Sense and Sensibility",
+    "slug": "sense-and-sensibility-50672",
+    "releaseAt": "2026-10-15",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003165/poster/lg/3/movie&uuid=274A5F3F-D8F5-44A0-AFC4-37EC4654A63C"
+  },
   "are-we-alone-56163": {
     "title": "Are We Alone?",
     "slug": "are-we-alone-56163",
@@ -60,28 +81,6 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003750/poster/lg/1/movie&uuid=FD0EA7B3-2D09-4F3D-A856-E13F4AC1E7E4"
   },
-  "gooische-vrouwen-2-56771": {
-    "title": "Gooische vrouwen 2",
-    "slug": "gooische-vrouwen-2-56771",
-    "releaseAt": "2026-11-19",
-    "genres": [
-      "Comedy",
-      "Drama",
-      "Romance"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003721/poster/lg/2/movie&uuid=9E0A5004-593B-46B6-9150-6AF473BBCB29"
-  },
-  "bumba-het-circusorkest-54613": {
-    "title": "Bumba: Het Circusorkest",
-    "slug": "bumba-het-circusorkest-54613",
-    "releaseAt": "2026-09-09",
-    "genres": [
-      "Family film",
-      "Fantasy",
-      "Kids film"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003504/poster/lg/11/movie&uuid=535D530E-521A-47A7-90CC-4ABDA4570874"
-  },
   "cakallarla-dans-8-sututgart-cikarmasi-57040": {
     "title": "\u00c7akallarla Dans 8: Sututgart \u00c7ikarmasi",
     "slug": "cakallarla-dans-8-sututgart-cikarmasi-57040",
@@ -90,16 +89,6 @@
       "Comedy"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003745/poster/lg/1/movie&uuid=EB943FA9-3343-4249-A22D-9B7751FCF4AB"
-  },
-  "gooische-vrouwen-44098": {
-    "title": "Gooische Vrouwen",
-    "slug": "gooische-vrouwen-44098",
-    "releaseAt": "2026-11-19",
-    "genres": [
-      "Drama",
-      "Romance"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00002450/poster/lg/5/movie&uuid=093E2E3A-2801-4E14-A14F-08D43356FCAF"
   },
   "catli-2-56154": {
     "title": "\u00c7atli 2",
@@ -132,25 +121,25 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003554/poster/lg/2/movie&uuid=8A4B9D96-462C-4A2C-B19D-E74FAEDC8586"
   },
-  "pressure-51722": {
-    "title": "Pressure",
-    "slug": "pressure-51722",
-    "releaseAt": "2026-09-10",
-    "genres": [
-      "Drama",
-      "War"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003304/poster/lg/2/movie&uuid=FF7F7EE0-5620-4BB4-8EEA-852FB577A1B5"
-  },
-  "sense-and-sensibility-50672": {
-    "title": "Sense and Sensibility",
-    "slug": "sense-and-sensibility-50672",
-    "releaseAt": "2026-10-15",
+  "gooische-vrouwen-44098": {
+    "title": "Gooische Vrouwen",
+    "slug": "gooische-vrouwen-44098",
+    "releaseAt": "2026-11-19",
     "genres": [
       "Drama",
       "Romance"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003165/poster/lg/3/movie&uuid=274A5F3F-D8F5-44A0-AFC4-37EC4654A63C"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00002450/poster/lg/5/movie&uuid=093E2E3A-2801-4E14-A14F-08D43356FCAF"
+  },
+  "nasza-rewolucja-57055": {
+    "title": "Nasza rewolucja",
+    "slug": "nasza-rewolucja-57055",
+    "releaseAt": "2026-11-20",
+    "genres": [
+      "Biopic",
+      "Drama"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003747/poster/lg/1/movie&uuid=22D76E46-55AA-4A71-8696-9EA118AEFB4F"
   },
   "130-jaar-film-in-den-haag-filmsterritis-57035": {
     "title": "130 jaar film in Den Haag: Filmsterritis",
@@ -214,17 +203,6 @@
     "releaseAt": "2027-02-06",
     "genres": [],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003388/poster/lg/1/movie&uuid=D7E464C6-A10C-4FA3-991F-55D94D96276A"
-  },
-  "arthur-christmas-56773": {
-    "title": "Arthur Christmas",
-    "slug": "arthur-christmas-56773",
-    "releaseAt": "2026-11-30",
-    "genres": [
-      "Adventure",
-      "Animation",
-      "Romance"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003723/poster/lg/2/movie&uuid=7D0387D4-CD59-40E7-A29A-333CBE0696C9"
   },
   "ask-tesadufleri-sever-3-57155": {
     "title": "Ask Tesad\u00fcfleri Sever 3",
@@ -314,14 +292,16 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003041/poster/lg/2/movie&uuid=6E4D02D3-E979-4926-BAB4-B40BD767CC42"
   },
-  "fjord-55511": {
-    "title": "Fjord",
-    "slug": "fjord-55511",
-    "releaseAt": "2026-12-03",
+  "gooische-vrouwen-2-56771": {
+    "title": "Gooische vrouwen 2",
+    "slug": "gooische-vrouwen-2-56771",
+    "releaseAt": "2026-11-19",
     "genres": [
-      "Drama"
+      "Comedy",
+      "Drama",
+      "Romance"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003656/poster/lg/2/movie&uuid=04AE3CB1-EA18-4C6B-891C-590C41C208F2"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003721/poster/lg/2/movie&uuid=9E0A5004-593B-46B6-9150-6AF473BBCB29"
   },
   "het-nederlands-filmorkest-maestro-del-cinema-57077": {
     "title": "Het Nederlands Filmorkest - Maestro del Cinema",
@@ -350,17 +330,6 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00002920/poster/lg/5/movie&uuid=7BF8DED3-8CCF-4988-85EE-04D5C173162D"
   },
-  "lord-of-the-rings-fellowship-of-the-ring-extended-36996": {
-    "title": "Lord of the Rings: Fellowship of the Ring Extended",
-    "slug": "lord-of-the-rings-fellowship-of-the-ring-extended-36996",
-    "releaseAt": "2026-12-03",
-    "genres": [
-      "Adventure",
-      "Drama",
-      "Fantasy"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00001601/poster/lg/6/movie&uuid=0801364D-4185-4C54-B2A3-05F513C15968"
-  },
   "lord-of-the-rings-return-of-the-king-extended-37000": {
     "title": "Lord of the Rings: Return of the King Extended",
     "slug": "lord-of-the-rings-return-of-the-king-extended-37000",
@@ -382,25 +351,6 @@
       "Drama"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00001603/poster/lg/5/movie&uuid=F4AC051C-9FC0-4A81-AB7C-14E2BEB21DEC"
-  },
-  "maximapark-49920": {
-    "title": "Maximapark",
-    "slug": "maximapark-49920",
-    "releaseAt": "2025-10-16",
-    "genres": [
-      "Documentary"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003074/poster/lg/7/movie&uuid=1D940B9E-2466-429C-ADD1-068404536494"
-  },
-  "nasza-rewolucja-57055": {
-    "title": "Nasza rewolucja",
-    "slug": "nasza-rewolucja-57055",
-    "releaseAt": "2026-11-20",
-    "genres": [
-      "Biopic",
-      "Drama"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003747/poster/lg/1/movie&uuid=22D76E46-55AA-4A71-8696-9EA118AEFB4F"
   },
   "nt-live-2026-fleabag-54772": {
     "title": "NT Live 2026 \u2013 Fleabag",
@@ -425,13 +375,6 @@
     "releaseAt": "2027-01-23",
     "genres": [],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003412/poster/lg/7/movie&uuid=B292BA41-DF7D-47B3-BC64-2AFD6D75ACFC"
-  },
-  "opera-macbeth-52696": {
-    "title": "Opera: Macbeth",
-    "slug": "opera-macbeth-52696",
-    "releaseAt": "2026-10-17",
-    "genres": [],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003410/poster/lg/15/movie&uuid=FB75BBF7-EB85-4999-A898-54DA2E8234D2"
   },
   "opera-manon-52700": {
     "title": "Opera: Manon",
@@ -484,6 +427,16 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003683/poster/lg/1/movie&uuid=C6881DF7-0C46-4790-95B8-616FB9A7F2FA"
   },
+  "pressure-51722": {
+    "title": "Pressure",
+    "slug": "pressure-51722",
+    "releaseAt": "2026-09-10",
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003304/poster/lg/2/movie&uuid=FF7F7EE0-5620-4BB4-8EEA-852FB577A1B5"
+  },
   "puur-de-nijs-ode-aan-rob-de-nijs-52143": {
     "title": "PUUR DE NIJS \u2013 Ode aan Rob de Nijs",
     "slug": "puur-de-nijs-ode-aan-rob-de-nijs-52143",
@@ -503,15 +456,6 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003753/poster/lg/1/movie&uuid=4853CFC6-F67B-4B72-9414-D64A21A6AF3A"
   },
-  "sound-sessions-olivia-dean-the-art-of-loving-53424": {
-    "title": "Sound Sessions: Olivia Dean - The Art of Loving",
-    "slug": "sound-sessions-olivia-dean-the-art-of-loving-53424",
-    "releaseAt": "2026-11-19",
-    "genres": [
-      "Music"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003450/poster/lg/1/movie&uuid=BAF32682-CCA0-4DFE-B979-B43A42837D1F"
-  },
   "the-animals-friends-last-farewell-tour-2027-52622": {
     "title": "The Animals & Friends: Last Farewell Tour 2027",
     "slug": "the-animals-friends-last-farewell-tour-2027-52622",
@@ -530,6 +474,17 @@
       "Romance"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003739/poster/lg/2/movie&uuid=F42B024D-AC17-408B-AE83-F3BD90F2EDD7"
+  },
+  "the-lord-of-the-rings-the-fellowship-of-the-ring-36996": {
+    "title": "The Lord Of The Rings: The Fellowship Of The Ring",
+    "slug": "the-lord-of-the-rings-the-fellowship-of-the-ring-36996",
+    "releaseAt": "2026-12-03",
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Fantasy"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00001601/poster/lg/7/movie&uuid=7C9085E4-1657-46E8-B34C-357DBE6A5473"
   },
   "the-music-of-live-aid-2027-52618": {
     "title": "The Music Of Live Aid 2027",
