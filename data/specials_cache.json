@@ -1,4 +1,13 @@
 {
+  "juf-braaksel-en-het-meesterbrein-51375": {
+    "title": "Juf Braaksel en het Meesterbrein",
+    "slug": "juf-braaksel-en-het-meesterbrein-51375",
+    "releaseAt": "2026-12-09",
+    "genres": [
+      "Kids film"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003264/poster/lg/3/movie&uuid=3A326B7E-3982-4956-86A0-6AFC14218DCF"
+  },
   "laatbloeier-51994": {
     "title": "Laatbloeier",
     "slug": "laatbloeier-51994",
@@ -9,14 +18,15 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003333/poster/lg/1/movie&uuid=EB22B7A6-BBA5-4467-AE9F-B7C85553603E"
   },
-  "juf-braaksel-en-het-meesterbrein-51375": {
-    "title": "Juf Braaksel en het Meesterbrein",
-    "slug": "juf-braaksel-en-het-meesterbrein-51375",
-    "releaseAt": "2026-12-09",
+  "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-55628": {
+    "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
+    "slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-55628",
+    "releaseAt": "2026-11-21",
     "genres": [
+      "Animation",
       "Kids film"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003264/poster/lg/3/movie&uuid=3A326B7E-3982-4956-86A0-6AFC14218DCF"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003684/poster/lg/1/movie&uuid=4D9E2835-6B94-41B7-9A78-FAAEDA957F08"
   },
   "the-lord-of-the-rings-the-fellowship-of-the-ring-36996": {
     "title": "The Lord Of The Rings: The Fellowship Of The Ring",
@@ -29,25 +39,27 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00001601/poster/lg/7/movie&uuid=7C9085E4-1657-46E8-B34C-357DBE6A5473"
   },
-  "i-play-rocky-56070": {
-    "title": "I Play Rocky",
-    "slug": "i-play-rocky-56070",
-    "releaseAt": "2026-11-19",
+  "lord-of-the-rings-the-two-towers-extended-36998": {
+    "title": "Lord of the Rings: The Two Towers Extended",
+    "slug": "lord-of-the-rings-the-two-towers-extended-36998",
+    "releaseAt": "2026-12-03",
     "genres": [
-      "Biopic",
+      "Action",
+      "Adventure",
       "Drama"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003696/poster/lg/2/movie&uuid=4D061404-F970-45E8-93F0-C87073ABBA60"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00001603/poster/lg/5/movie&uuid=F4AC051C-9FC0-4A81-AB7C-14E2BEB21DEC"
   },
-  "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-55628": {
-    "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
-    "slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-55628",
-    "releaseAt": "2026-11-21",
+  "lord-of-the-rings-return-of-the-king-extended-37000": {
+    "title": "Lord of the Rings: Return of the King Extended",
+    "slug": "lord-of-the-rings-return-of-the-king-extended-37000",
+    "releaseAt": "2026-12-03",
     "genres": [
-      "Animation",
-      "Kids film"
+      "Action",
+      "Adventure",
+      "Drama"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003684/poster/lg/1/movie&uuid=4D9E2835-6B94-41B7-9A78-FAAEDA957F08"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00001605/poster/lg/5/movie&uuid=4043FC3B-55FB-4C19-A5C9-18CF353F0A66"
   },
   "2-aile-arasinda-56822": {
     "title": "2 Aile Arasinda",
@@ -59,25 +71,22 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003726/poster/lg/1/movie&uuid=55471B48-7A89-42C8-AD18-88D3B244A35E"
   },
-  "s-nicholas-and-the-lost-letter-57131": {
-    "title": "S Nicholas and the Lost Letter",
-    "slug": "s-nicholas-and-the-lost-letter-57131",
-    "releaseAt": "2026-12-03",
+  "i-play-rocky-56070": {
+    "title": "I Play Rocky",
+    "slug": "i-play-rocky-56070",
+    "releaseAt": "2026-11-19",
     "genres": [
-      "Family film",
-      "Romance"
+      "Biopic",
+      "Drama"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003753/poster/lg/1/movie&uuid=4853CFC6-F67B-4B72-9414-D64A21A6AF3A"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003696/poster/lg/2/movie&uuid=4D061404-F970-45E8-93F0-C87073ABBA60"
   },
-  "amelie-25th-anniversary-43959": {
-    "title": "Am\u00e9lie \u2013 25th anniversary",
-    "slug": "amelie-25th-anniversary-43959",
-    "releaseAt": "2026-12-03",
-    "genres": [
-      "Comedy",
-      "Romance"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00002284/poster/lg/5/movie&uuid=575E9AD3-7766-46AC-A659-450683190D51"
+  "met-opera-2026-27-samson-et-dalila-52697": {
+    "title": "Met Opera 2026-27: Samson et Dalila",
+    "slug": "met-opera-2026-27-samson-et-dalila-52697",
+    "releaseAt": "2026-12-05",
+    "genres": [],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003411/poster/lg/15/movie&uuid=C45D8ABE-C947-4EAC-821A-F64CDEFB61EF"
   },
   "ramayana-55571": {
     "title": "Ramayana",
@@ -90,26 +99,53 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003669/poster/lg/5/movie&uuid=B5987CBF-408B-4EBE-8408-7A4B7DB048E1"
   },
-  "lord-of-the-rings-the-two-towers-extended-36998": {
-    "title": "Lord of the Rings: The Two Towers Extended",
-    "slug": "lord-of-the-rings-the-two-towers-extended-36998",
+  "amelie-25th-anniversary-43959": {
+    "title": "Am\u00e9lie \u2013 25th anniversary",
+    "slug": "amelie-25th-anniversary-43959",
     "releaseAt": "2026-12-03",
     "genres": [
-      "Action",
-      "Adventure",
+      "Comedy",
+      "Romance"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00002284/poster/lg/5/movie&uuid=575E9AD3-7766-46AC-A659-450683190D51"
+  },
+  "are-we-alone-56163": {
+    "title": "Are We Alone?",
+    "slug": "are-we-alone-56163",
+    "releaseAt": "2026-11-03",
+    "genres": [
+      "Documentary"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003699/poster/lg/3/movie&uuid=7A9A9EF8-1641-4901-B19A-F7FDF6434B4A"
+  },
+  "dikkie-dik-3-dikkie-dik-krijgt-bezoek-54468": {
+    "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
+    "slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-54468",
+    "releaseAt": "2026-12-16",
+    "genres": [
+      "Animation",
+      "Kids film"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003469/poster/lg/1/movie&uuid=CB05330F-1F0E-4EA7-8C53-20C527CFECD7"
+  },
+  "george-michael-the-faith-tour-54969": {
+    "title": "George Michael - The Faith Tour",
+    "slug": "george-michael-the-faith-tour-54969",
+    "releaseAt": "2026-11-05",
+    "genres": [
+      "Documentary",
+      "Music"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003554/poster/lg/2/movie&uuid=8A4B9D96-462C-4A2C-B19D-E74FAEDC8586"
+  },
+  "ask-tesadufleri-sever-3-57155": {
+    "title": "Ask Tesad\u00fcfleri Sever 3",
+    "slug": "ask-tesadufleri-sever-3-57155",
+    "releaseAt": "2026-11-03",
+    "genres": [
       "Drama"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00001603/poster/lg/5/movie&uuid=F4AC051C-9FC0-4A81-AB7C-14E2BEB21DEC"
-  },
-  "pressure-51722": {
-    "title": "Pressure",
-    "slug": "pressure-51722",
-    "releaseAt": "2026-09-10",
-    "genres": [
-      "Drama",
-      "War"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003304/poster/lg/2/movie&uuid=FF7F7EE0-5620-4BB4-8EEA-852FB577A1B5"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003755/poster/lg/1/movie&uuid=E2BF4366-9E76-49E5-90CE-66368B2B77A9"
   },
   "yeh-prem-mol-liya-57105": {
     "title": "Yeh Prem Mol Liya",
@@ -122,15 +158,6 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003750/poster/lg/1/movie&uuid=FD0EA7B3-2D09-4F3D-A856-E13F4AC1E7E4"
   },
-  "cakallarla-dans-8-sututgart-cikarmasi-57040": {
-    "title": "\u00c7akallarla Dans 8: Sututgart \u00c7ikarmasi",
-    "slug": "cakallarla-dans-8-sututgart-cikarmasi-57040",
-    "releaseAt": "2026-11-19",
-    "genres": [
-      "Comedy"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003745/poster/lg/1/movie&uuid=EB943FA9-3343-4249-A22D-9B7751FCF4AB"
-  },
   "130-jaar-film-in-den-haag-filmsterritis-57035": {
     "title": "130 jaar film in Den Haag: Filmsterritis",
     "slug": "130-jaar-film-in-den-haag-filmsterritis-57035",
@@ -141,9 +168,9 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003744/poster/lg/1/movie&uuid=DCF7D377-8985-4707-AC95-C666DF0FF7A9"
   },
-  "abba-gold-europe-xmas-show-51959": {
-    "title": "Abba Gold Europe Xmas Show",
-    "slug": "abba-gold-europe-xmas-show-51959",
+  "abba-gold-europe-xmas-show-met-afterparty-51959": {
+    "title": "Abba Gold Europe Xmas Show - met afterparty",
+    "slug": "abba-gold-europe-xmas-show-met-afterparty-51959",
     "releaseAt": "2026-12-17",
     "genres": [],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003324/poster/lg/1/movie&uuid=96373902-29D2-47E7-95BA-7A3F823A0E9B"
@@ -174,15 +201,6 @@
     "genres": [],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003388/poster/lg/1/movie&uuid=D7E464C6-A10C-4FA3-991F-55D94D96276A"
   },
-  "are-we-alone-56163": {
-    "title": "Are We Alone?",
-    "slug": "are-we-alone-56163",
-    "releaseAt": "2026-11-03",
-    "genres": [
-      "Documentary"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003699/poster/lg/3/movie&uuid=7A9A9EF8-1641-4901-B19A-F7FDF6434B4A"
-  },
   "arrival-38080": {
     "title": "Arrival",
     "slug": "arrival-38080",
@@ -192,16 +210,7 @@
       "Mystery",
       "Science Fiction"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/id/38080/backdrop/284856/lg/1/1796313670058-c18fa278-8065-4e61-9769-4e37f99a49af-1.jpg"
-  },
-  "ask-tesadufleri-sever-3-57155": {
-    "title": "Ask Tesad\u00fcfleri Sever 3",
-    "slug": "ask-tesadufleri-sever-3-57155",
-    "releaseAt": "2026-11-03",
-    "genres": [
-      "Drama"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003755/poster/lg/1/movie&uuid=E2BF4366-9E76-49E5-90CE-66368B2B77A9"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00001761/poster/lg/1/movie&uuid=F61C9BAD-5B77-4E86-A90E-E024498E5427"
   },
   "ballet-la-bayadere-52960": {
     "title": "Ballet: La Bayadere",
@@ -253,6 +262,15 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003504/poster/lg/11/movie&uuid=535D530E-521A-47A7-90CC-4ABDA4570874"
   },
+  "cakallarla-dans-8-sututgart-cikarmasi-57040": {
+    "title": "\u00c7akallarla Dans 8: Sututgart \u00c7ikarmasi",
+    "slug": "cakallarla-dans-8-sututgart-cikarmasi-57040",
+    "releaseAt": "2026-11-19",
+    "genres": [
+      "Comedy"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003745/poster/lg/1/movie&uuid=EB943FA9-3343-4249-A22D-9B7751FCF4AB"
+  },
   "coldplace-tribute-to-coldplay-parachutes-tour-50872": {
     "title": "Coldplace - Tribute to Coldplay Parachutes Tour",
     "slug": "coldplace-tribute-to-coldplay-parachutes-tour-50872",
@@ -261,16 +279,6 @@
       "Music"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003199/poster/lg/14/movie&uuid=308835D4-AFAF-4AC3-9F50-73678ED6CF9E"
-  },
-  "dikkie-dik-3-dikkie-dik-krijgt-bezoek-54468": {
-    "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
-    "slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-54468",
-    "releaseAt": "2026-12-16",
-    "genres": [
-      "Animation",
-      "Kids film"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003469/poster/lg/1/movie&uuid=CB05330F-1F0E-4EA7-8C53-20C527CFECD7"
   },
   "dune-double-bill-38059": {
     "title": "Dune Double Bill",
@@ -303,16 +311,6 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003041/poster/lg/2/movie&uuid=6E4D02D3-E979-4926-BAB4-B40BD767CC42"
   },
-  "george-michael-the-faith-tour-54969": {
-    "title": "George Michael - The Faith Tour",
-    "slug": "george-michael-the-faith-tour-54969",
-    "releaseAt": "2026-11-05",
-    "genres": [
-      "Documentary",
-      "Music"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003554/poster/lg/2/movie&uuid=8A4B9D96-462C-4A2C-B19D-E74FAEDC8586"
-  },
   "het-nederlands-filmorkest-maestro-del-cinema-57077": {
     "title": "Het Nederlands Filmorkest - Maestro del Cinema",
     "slug": "het-nederlands-filmorkest-maestro-del-cinema-57077",
@@ -339,24 +337,6 @@
       "Drama"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003492/poster/lg/1/movie&uuid=8C065EF7-038A-4B15-B2AC-C96603F90A23"
-  },
-  "lord-of-the-rings-return-of-the-king-extended-37000": {
-    "title": "Lord of the Rings: Return of the King Extended",
-    "slug": "lord-of-the-rings-return-of-the-king-extended-37000",
-    "releaseAt": "2026-12-03",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Drama"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00001605/poster/lg/5/movie&uuid=4043FC3B-55FB-4C19-A5C9-18CF353F0A66"
-  },
-  "met-opera-2026-27-samson-et-dalila-52697": {
-    "title": "Met Opera 2026-27: Samson et Dalila",
-    "slug": "met-opera-2026-27-samson-et-dalila-52697",
-    "releaseAt": "2026-12-05",
-    "genres": [],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003411/poster/lg/15/movie&uuid=C45D8ABE-C947-4EAC-821A-F64CDEFB61EF"
   },
   "nt-live-2026-fleabag-54772": {
     "title": "NT Live 2026 \u2013 Fleabag",
@@ -444,6 +424,16 @@
       "Romance"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003165/poster/lg/3/movie&uuid=274A5F3F-D8F5-44A0-AFC4-37EC4654A63C"
+  },
+  "s-nicholas-and-the-lost-letter-57131": {
+    "title": "S Nicholas and the Lost Letter",
+    "slug": "s-nicholas-and-the-lost-letter-57131",
+    "releaseAt": "2026-12-03",
+    "genres": [
+      "Family film",
+      "Romance"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003753/poster/lg/1/movie&uuid=4853CFC6-F67B-4B72-9414-D64A21A6AF3A"
   },
   "the-animals-friends-last-farewell-tour-2027-52622": {
     "title": "The Animals & Friends: Last Farewell Tour 2027",
