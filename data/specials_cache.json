@@ -1,14 +1,4 @@
 {
-  "i-play-rocky-56070": {
-    "title": "I Play Rocky",
-    "slug": "i-play-rocky-56070",
-    "releaseAt": "2026-11-19",
-    "genres": [
-      "Biopic",
-      "Drama"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003696/poster/lg/2/movie&uuid=4D061404-F970-45E8-93F0-C87073ABBA60"
-  },
   "laatbloeier-51994": {
     "title": "Laatbloeier",
     "slug": "laatbloeier-51994",
@@ -29,6 +19,16 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003684/poster/lg/1/movie&uuid=4D9E2835-6B94-41B7-9A78-FAAEDA957F08"
   },
+  "i-play-rocky-56070": {
+    "title": "I Play Rocky",
+    "slug": "i-play-rocky-56070",
+    "releaseAt": "2026-11-19",
+    "genres": [
+      "Biopic",
+      "Drama"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003696/poster/lg/2/movie&uuid=4D061404-F970-45E8-93F0-C87073ABBA60"
+  },
   "sense-and-sensibility-50672": {
     "title": "Sense and Sensibility",
     "slug": "sense-and-sensibility-50672",
@@ -39,16 +39,15 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003165/poster/lg/3/movie&uuid=274A5F3F-D8F5-44A0-AFC4-37EC4654A63C"
   },
-  "the-lord-of-the-rings-the-fellowship-of-the-ring-36996": {
-    "title": "The Lord Of The Rings: The Fellowship Of The Ring",
-    "slug": "the-lord-of-the-rings-the-fellowship-of-the-ring-36996",
+  "amelie-25th-anniversary-43959": {
+    "title": "Am\u00e9lie \u2013 25th anniversary",
+    "slug": "amelie-25th-anniversary-43959",
     "releaseAt": "2026-12-03",
     "genres": [
-      "Adventure",
-      "Drama",
-      "Fantasy"
+      "Comedy",
+      "Romance"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00001601/poster/lg/7/movie&uuid=7C9085E4-1657-46E8-B34C-357DBE6A5473"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00002284/poster/lg/5/movie&uuid=575E9AD3-7766-46AC-A659-450683190D51"
   },
   "2-aile-arasinda-56822": {
     "title": "2 Aile Arasinda",
@@ -60,15 +59,16 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003726/poster/lg/1/movie&uuid=55471B48-7A89-42C8-AD18-88D3B244A35E"
   },
-  "amelie-25th-anniversary-43959": {
-    "title": "Am\u00e9lie \u2013 25th anniversary",
-    "slug": "amelie-25th-anniversary-43959",
+  "the-lord-of-the-rings-the-fellowship-of-the-ring-36996": {
+    "title": "The Lord Of The Rings: The Fellowship Of The Ring",
+    "slug": "the-lord-of-the-rings-the-fellowship-of-the-ring-36996",
     "releaseAt": "2026-12-03",
     "genres": [
-      "Comedy",
-      "Romance"
+      "Adventure",
+      "Drama",
+      "Fantasy"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00002284/poster/lg/5/movie&uuid=575E9AD3-7766-46AC-A659-450683190D51"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00001601/poster/lg/7/movie&uuid=7C9085E4-1657-46E8-B34C-357DBE6A5473"
   },
   "ramayana-55571": {
     "title": "Ramayana",
@@ -90,17 +90,6 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003699/poster/lg/3/movie&uuid=7A9A9EF8-1641-4901-B19A-F7FDF6434B4A"
   },
-  "lord-of-the-rings-the-two-towers-extended-36998": {
-    "title": "Lord of the Rings: The Two Towers Extended",
-    "slug": "lord-of-the-rings-the-two-towers-extended-36998",
-    "releaseAt": "2026-12-03",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Drama"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00001603/poster/lg/5/movie&uuid=F4AC051C-9FC0-4A81-AB7C-14E2BEB21DEC"
-  },
   "yeh-prem-mol-liya-57105": {
     "title": "Yeh Prem Mol Liya",
     "slug": "yeh-prem-mol-liya-57105",
@@ -111,6 +100,36 @@
       "Romance"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003750/poster/lg/1/movie&uuid=FD0EA7B3-2D09-4F3D-A856-E13F4AC1E7E4"
+  },
+  "cakallarla-dans-8-sututgart-cikarmasi-57040": {
+    "title": "\u00c7akallarla Dans 8: Sututgart \u00c7ikarmasi",
+    "slug": "cakallarla-dans-8-sututgart-cikarmasi-57040",
+    "releaseAt": "2026-11-19",
+    "genres": [
+      "Comedy"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003745/poster/lg/1/movie&uuid=EB943FA9-3343-4249-A22D-9B7751FCF4AB"
+  },
+  "george-michael-the-faith-tour-54969": {
+    "title": "George Michael - The Faith Tour",
+    "slug": "george-michael-the-faith-tour-54969",
+    "releaseAt": "2026-11-05",
+    "genres": [
+      "Documentary",
+      "Music"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003554/poster/lg/2/movie&uuid=8A4B9D96-462C-4A2C-B19D-E74FAEDC8586"
+  },
+  "lord-of-the-rings-return-of-the-king-extended-37000": {
+    "title": "Lord of the Rings: Return of the King Extended",
+    "slug": "lord-of-the-rings-return-of-the-king-extended-37000",
+    "releaseAt": "2026-12-03",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00001605/poster/lg/5/movie&uuid=4043FC3B-55FB-4C19-A5C9-18CF353F0A66"
   },
   "130-jaar-film-in-den-haag-filmsterritis-57035": {
     "title": "130 jaar film in Den Haag: Filmsterritis",
@@ -194,7 +213,7 @@
     "slug": "ballet-swan-lake-41949",
     "releaseAt": "2026-12-13",
     "genres": [],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00000492/poster/lg/13/movie&uuid=D8F7C3B0-C3E1-4A45-86ED-F1E69916DCFE"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00000492/poster/lg/14/movie&uuid=6DD143EB-7D54-4083-BAC5-E5CD573DC67F"
   },
   "beatlestory-2027-the-fabulous-tribute-show-52621": {
     "title": "BeatleStory 2027 - The Fabulous Tribute Show",
@@ -225,14 +244,15 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003504/poster/lg/11/movie&uuid=535D530E-521A-47A7-90CC-4ABDA4570874"
   },
-  "cakallarla-dans-8-sututgart-cikarmasi-57040": {
-    "title": "\u00c7akallarla Dans 8: Sututgart \u00c7ikarmasi",
-    "slug": "cakallarla-dans-8-sututgart-cikarmasi-57040",
-    "releaseAt": "2026-11-19",
+  "chateau-moordland-54467": {
+    "title": "Chateau Moordland",
+    "slug": "chateau-moordland-54467",
+    "releaseAt": "2026-12-17",
     "genres": [
-      "Comedy"
+      "Comedy",
+      "Mystery"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003745/poster/lg/1/movie&uuid=EB943FA9-3343-4249-A22D-9B7751FCF4AB"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003468/poster/lg/1/movie&uuid=68C9C66C-075E-40B4-8A52-5568AC68A6FD"
   },
   "coldplace-tribute-to-coldplay-parachutes-tour-50872": {
     "title": "Coldplace - Tribute to Coldplay Parachutes Tour",
@@ -241,7 +261,7 @@
     "genres": [
       "Music"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003199/poster/lg/14/movie&uuid=308835D4-AFAF-4AC3-9F50-73678ED6CF9E"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003199/poster/lg/15/movie&uuid=0CAEA241-C852-4703-A302-7825948F9955"
   },
   "dikkie-dik-3-dikkie-dik-krijgt-bezoek-54468": {
     "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
@@ -252,6 +272,16 @@
       "Kids film"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003469/poster/lg/1/movie&uuid=CB05330F-1F0E-4EA7-8C53-20C527CFECD7"
+  },
+  "dikkie-dik-en-de-verdwenen-knuffel-re-release-52704": {
+    "title": "Dikkie Dik en de verdwenen knuffel (re-release)",
+    "slug": "dikkie-dik-en-de-verdwenen-knuffel-re-release-52704",
+    "releaseAt": "2026-06-24",
+    "genres": [
+      "Animation",
+      "Kids film"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003418/poster/lg/3/movie&uuid=DFB6181D-EC15-49E9-95E8-91B721C35A4F"
   },
   "dune-double-bill-38059": {
     "title": "Dune Double Bill",
@@ -284,16 +314,6 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003041/poster/lg/2/movie&uuid=6E4D02D3-E979-4926-BAB4-B40BD767CC42"
   },
-  "george-michael-the-faith-tour-54969": {
-    "title": "George Michael - The Faith Tour",
-    "slug": "george-michael-the-faith-tour-54969",
-    "releaseAt": "2026-11-05",
-    "genres": [
-      "Documentary",
-      "Music"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003554/poster/lg/2/movie&uuid=8A4B9D96-462C-4A2C-B19D-E74FAEDC8586"
-  },
   "het-nederlands-filmorkest-maestro-del-cinema-57077": {
     "title": "Het Nederlands Filmorkest - Maestro del Cinema",
     "slug": "het-nederlands-filmorkest-maestro-del-cinema-57077",
@@ -321,16 +341,16 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003492/poster/lg/1/movie&uuid=8C065EF7-038A-4B15-B2AC-C96603F90A23"
   },
-  "lord-of-the-rings-return-of-the-king-extended-37000": {
-    "title": "Lord of the Rings: Return of the King Extended",
-    "slug": "lord-of-the-rings-return-of-the-king-extended-37000",
+  "lord-of-the-rings-the-two-towers-extended-36998": {
+    "title": "Lord of the Rings: The Two Towers Extended",
+    "slug": "lord-of-the-rings-the-two-towers-extended-36998",
     "releaseAt": "2026-12-03",
     "genres": [
       "Action",
       "Adventure",
       "Drama"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00001605/poster/lg/5/movie&uuid=4043FC3B-55FB-4C19-A5C9-18CF353F0A66"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00001603/poster/lg/5/movie&uuid=F4AC051C-9FC0-4A81-AB7C-14E2BEB21DEC"
   },
   "maatrubhumi-may-war-rest-in-peace-57220": {
     "title": "Maatrubhumi: May War Rest in Peace",
@@ -361,7 +381,7 @@
     "slug": "opera-la-fanciulla-del-west-52698",
     "releaseAt": "2027-01-23",
     "genres": [],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003412/poster/lg/8/movie&uuid=641CEE10-B33E-45F3-A194-B2B43015A9A2"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003412/poster/lg/9/movie&uuid=3A332CF8-97F1-4153-88DC-38E5DB665662"
   },
   "opera-manon-52700": {
     "title": "Opera: Manon",
@@ -406,6 +426,17 @@
       "Music"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003683/poster/lg/1/movie&uuid=C6881DF7-0C46-4790-95B8-616FB9A7F2FA"
+  },
+  "przepis-na-swieta-57180": {
+    "title": "Przepis na Swieta",
+    "slug": "przepis-na-swieta-57180",
+    "releaseAt": "2026-12-04",
+    "genres": [
+      "Comedy",
+      "Polish film",
+      "Romance"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003756/poster/lg/1/movie&uuid=50FAA641-29A8-4B41-A94D-2F7867D366A4"
   },
   "puur-de-nijs-ode-aan-rob-de-nijs-52143": {
     "title": "PUUR DE NIJS \u2013 Ode aan Rob de Nijs",
