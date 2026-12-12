@@ -9,6 +9,15 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003469/poster/lg/1/movie&uuid=CB05330F-1F0E-4EA7-8C53-20C527CFECD7"
   },
+  "andre-rieu-s-2026-christmas-concert-let-it-snow-55146": {
+    "title": "Andr\u00e9 Rieu's 2026 Christmas Concert: Let It Snow",
+    "slug": "andre-rieu-s-2026-christmas-concert-let-it-snow-55146",
+    "releaseAt": "2026-12-12",
+    "genres": [
+      "Music"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003587/poster/lg/1/movie&uuid=9BFF7BF6-12D0-4DAC-8C4F-5D2CCB1729D5"
+  },
   "laatbloeier-51994": {
     "title": "Laatbloeier",
     "slug": "laatbloeier-51994",
@@ -19,15 +28,6 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003333/poster/lg/1/movie&uuid=EB22B7A6-BBA5-4467-AE9F-B7C85553603E"
   },
-  "andre-rieu-s-2026-christmas-concert-let-it-snow-55146": {
-    "title": "Andr\u00e9 Rieu's 2026 Christmas Concert: Let It Snow",
-    "slug": "andre-rieu-s-2026-christmas-concert-let-it-snow-55146",
-    "releaseAt": "2026-12-12",
-    "genres": [
-      "Music"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003587/poster/lg/1/movie&uuid=9BFF7BF6-12D0-4DAC-8C4F-5D2CCB1729D5"
-  },
   "racing-johnny-56210": {
     "title": "Racing Johnny",
     "slug": "racing-johnny-56210",
@@ -37,6 +37,16 @@
       "Kids film"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003701/poster/lg/1/movie&uuid=0501AA88-2C48-4407-8880-FA82B207B4DF"
+  },
+  "dune-double-bill-38059": {
+    "title": "Dune Double Bill",
+    "slug": "dune-double-bill-38059",
+    "releaseAt": "2026-12-10",
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00001758/poster/lg/9/movie&uuid=EDEB0411-A2A1-4EF8-81DE-C2449DD0BAC7"
   },
   "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-55628": {
     "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
@@ -77,34 +87,12 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003468/poster/lg/1/movie&uuid=68C9C66C-075E-40B4-8A52-5568AC68A6FD"
   },
-  "i-play-rocky-56070": {
-    "title": "I Play Rocky",
-    "slug": "i-play-rocky-56070",
-    "releaseAt": "2026-11-19",
-    "genres": [
-      "Biopic",
-      "Drama"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003696/poster/lg/2/movie&uuid=4D061404-F970-45E8-93F0-C87073ABBA60"
-  },
-  "are-we-alone-56163": {
-    "title": "Are We Alone?",
-    "slug": "are-we-alone-56163",
-    "releaseAt": "2026-11-03",
-    "genres": [
-      "Documentary"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003699/poster/lg/3/movie&uuid=7A9A9EF8-1641-4901-B19A-F7FDF6434B4A"
-  },
-  "dune-double-bill-imax-38058": {
-    "title": "Dune Double Bill IMAX",
-    "slug": "dune-double-bill-imax-38058",
-    "releaseAt": "2026-12-10",
-    "genres": [
-      "Action",
-      "Adventure"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00001757/poster/lg/11/movie&uuid=55974843-8EDD-4C9B-AD2A-5EE0D1D33328"
+  "ballet-swan-lake-41949": {
+    "title": "Ballet: Swan Lake",
+    "slug": "ballet-swan-lake-41949",
+    "releaseAt": "2026-12-13",
+    "genres": [],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00000492/poster/lg/14/movie&uuid=6DD143EB-7D54-4083-BAC5-E5CD573DC67F"
   },
   "ramayana-55571": {
     "title": "Ramayana",
@@ -117,6 +105,16 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003669/poster/lg/5/movie&uuid=B5987CBF-408B-4EBE-8408-7A4B7DB048E1"
   },
+  "i-play-rocky-56070": {
+    "title": "I Play Rocky",
+    "slug": "i-play-rocky-56070",
+    "releaseAt": "2026-11-19",
+    "genres": [
+      "Biopic",
+      "Drama"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003696/poster/lg/2/movie&uuid=4D061404-F970-45E8-93F0-C87073ABBA60"
+  },
   "violette-56770": {
     "title": "Violette",
     "slug": "violette-56770",
@@ -125,6 +123,24 @@
       "Drama"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003720/poster/lg/1/movie&uuid=0BBF0EE4-0596-48BC-AD52-FF6F2614203A"
+  },
+  "you-can-see-everything-56945": {
+    "title": "You Can See Everything",
+    "slug": "you-can-see-everything-56945",
+    "releaseAt": "2027-01-07",
+    "genres": [
+      "Documentary"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003735/poster/lg/1/movie&uuid=EDECD96E-EBBB-4586-BE92-45B1E8AFC5D5"
+  },
+  "are-we-alone-56163": {
+    "title": "Are We Alone?",
+    "slug": "are-we-alone-56163",
+    "releaseAt": "2026-11-03",
+    "genres": [
+      "Documentary"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003699/poster/lg/3/movie&uuid=7A9A9EF8-1641-4901-B19A-F7FDF6434B4A"
   },
   "maatrubhumi-may-war-rest-in-peace-57220": {
     "title": "Maatrubhumi: May War Rest in Peace",
@@ -137,15 +153,12 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003762/poster/lg/1/movie&uuid=62E42EF2-CFBC-4256-8017-46D49BB3DD82"
   },
-  "amelie-25th-anniversary-43959": {
-    "title": "Am\u00e9lie \u2013 25th anniversary",
-    "slug": "amelie-25th-anniversary-43959",
-    "releaseAt": "2026-12-03",
-    "genres": [
-      "Comedy",
-      "Romance"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00002284/poster/lg/5/movie&uuid=575E9AD3-7766-46AC-A659-450683190D51"
+  "nt-live-2026-fleabag-54772": {
+    "title": "NT Live 2026 \u2013 Fleabag",
+    "slug": "nt-live-2026-fleabag-54772",
+    "releaseAt": "2026-12-10",
+    "genres": [],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003523/poster/lg/2/movie&uuid=A8540714-62FC-41B0-92B9-8078255DDF15"
   },
   "george-michael-the-faith-tour-54969": {
     "title": "George Michael - The Faith Tour",
@@ -157,15 +170,26 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003554/poster/lg/2/movie&uuid=8A4B9D96-462C-4A2C-B19D-E74FAEDC8586"
   },
-  "dune-double-bill-38059": {
-    "title": "Dune Double Bill",
-    "slug": "dune-double-bill-38059",
-    "releaseAt": "2026-12-10",
+  "amelie-25th-anniversary-43959": {
+    "title": "Am\u00e9lie \u2013 25th anniversary",
+    "slug": "amelie-25th-anniversary-43959",
+    "releaseAt": "2026-12-03",
     "genres": [
-      "Action",
-      "Adventure"
+      "Comedy",
+      "Romance"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00001758/poster/lg/9/movie&uuid=EDEB0411-A2A1-4EF8-81DE-C2449DD0BAC7"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00002284/poster/lg/5/movie&uuid=575E9AD3-7766-46AC-A659-450683190D51"
+  },
+  "przepis-na-swieta-57180": {
+    "title": "Przepis na Swieta",
+    "slug": "przepis-na-swieta-57180",
+    "releaseAt": "2026-12-04",
+    "genres": [
+      "Comedy",
+      "Polish film",
+      "Romance"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003756/poster/lg/1/movie&uuid=50FAA641-29A8-4B41-A94D-2F7867D366A4"
   },
   "the-lord-of-the-rings-the-fellowship-of-the-ring-36996": {
     "title": "The Lord Of The Rings: The Fellowship Of The Ring",
@@ -189,15 +213,6 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003750/poster/lg/1/movie&uuid=FD0EA7B3-2D09-4F3D-A856-E13F4AC1E7E4"
   },
-  "you-can-see-everything-56945": {
-    "title": "You Can See Everything",
-    "slug": "you-can-see-everything-56945",
-    "releaseAt": "2027-01-07",
-    "genres": [
-      "Documentary"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003735/poster/lg/1/movie&uuid=EDECD96E-EBBB-4586-BE92-45B1E8AFC5D5"
-  },
   "a-christmas-carol-2009-43090": {
     "title": "A Christmas Carol (2009)",
     "slug": "a-christmas-carol-2009-43090",
@@ -207,17 +222,6 @@
       "Drama"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00002224/poster/lg/4/movie&uuid=79AA7C0D-E8FA-41EF-BF25-4D4506814682"
-  },
-  "przepis-na-swieta-57180": {
-    "title": "Przepis na Swieta",
-    "slug": "przepis-na-swieta-57180",
-    "releaseAt": "2026-12-04",
-    "genres": [
-      "Comedy",
-      "Polish film",
-      "Romance"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003756/poster/lg/1/movie&uuid=50FAA641-29A8-4B41-A94D-2F7867D366A4"
   },
   "130-jaar-film-in-den-haag-filmsterritis-57035": {
     "title": "130 jaar film in Den Haag: Filmsterritis",
@@ -244,6 +248,17 @@
       "Music"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003764/poster/lg/1/movie&uuid=C24E9C18-3C01-4291-ADD4-9F785875CF2E"
+  },
+  "angry-birds-3-nl-49947": {
+    "title": "Angry Birds 3 (NL)",
+    "slug": "angry-birds-3-nl-49947",
+    "releaseAt": "2026-12-24",
+    "genres": [
+      "Animation",
+      "Comedy",
+      "Kids film"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003080/poster/lg/3/movie&uuid=B0D3A765-97E8-45D0-9C4F-7A60B95B6B62"
   },
   "a-pink-floyd-experience-2027-52617": {
     "title": "A Pink Floyd experience 2027",
@@ -285,13 +300,6 @@
     "releaseAt": "2027-03-11",
     "genres": [],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003445/poster/lg/1/movie&uuid=B10AE5EE-8125-413B-AF82-352B5D9D2436"
-  },
-  "ballet-swan-lake-41949": {
-    "title": "Ballet: Swan Lake",
-    "slug": "ballet-swan-lake-41949",
-    "releaseAt": "2026-12-13",
-    "genres": [],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00000492/poster/lg/14/movie&uuid=6DD143EB-7D54-4083-BAC5-E5CD573DC67F"
   },
   "beatlestory-2027-the-fabulous-tribute-show-52621": {
     "title": "BeatleStory 2027 - The Fabulous Tribute Show",
@@ -336,7 +344,7 @@
     "genres": [
       "Romance"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003614/poster/lg/1/movie&uuid=F1AC7125-464C-46B0-84EC-4AF4D7FFD628"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003614/poster/lg/2/movie&uuid=6E2C0C4B-FA0D-4294-9820-D3D783D9066E"
   },
   "dikkie-dik-en-de-verdwenen-knuffel-re-release-52704": {
     "title": "Dikkie Dik en de verdwenen knuffel (re-release)",
@@ -347,6 +355,16 @@
       "Kids film"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003418/poster/lg/3/movie&uuid=DFB6181D-EC15-49E9-95E8-91B721C35A4F"
+  },
+  "dune-double-bill-imax-38058": {
+    "title": "Dune Double Bill IMAX",
+    "slug": "dune-double-bill-imax-38058",
+    "releaseAt": "2026-12-10",
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00001757/poster/lg/11/movie&uuid=55974843-8EDD-4C9B-AD2A-5EE0D1D33328"
   },
   "dune-part-three-49620": {
     "title": "Dune: Part Three",
@@ -405,13 +423,6 @@
     "releaseAt": "2026-12-05",
     "genres": [],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003411/poster/lg/15/movie&uuid=C45D8ABE-C947-4EAC-821A-F64CDEFB61EF"
-  },
-  "nt-live-2026-fleabag-54772": {
-    "title": "NT Live 2026 \u2013 Fleabag",
-    "slug": "nt-live-2026-fleabag-54772",
-    "releaseAt": "2026-12-10",
-    "genres": [],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003523/poster/lg/2/movie&uuid=A8540714-62FC-41B0-92B9-8078255DDF15"
   },
   "opera-la-fanciulla-del-west-52698": {
     "title": "Opera: La Fanciulla del West",
