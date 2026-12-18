@@ -1,14 +1,4 @@
 {
-  "dikkie-dik-3-dikkie-dik-krijgt-bezoek-54468": {
-    "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
-    "slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-54468",
-    "releaseAt": "2026-12-16",
-    "genres": [
-      "Animation",
-      "Kids film"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003469/poster/lg/1/movie&uuid=CB05330F-1F0E-4EA7-8C53-20C527CFECD7"
-  },
   "angry-birds-3-nl-49947": {
     "title": "Angry Birds 3 (NL)",
     "slug": "angry-birds-3-nl-49947",
@@ -19,6 +9,25 @@
       "Kids film"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003080/poster/lg/3/movie&uuid=B0D3A765-97E8-45D0-9C4F-7A60B95B6B62"
+  },
+  "dikkie-dik-3-dikkie-dik-krijgt-bezoek-54468": {
+    "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
+    "slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-54468",
+    "releaseAt": "2026-12-16",
+    "genres": [
+      "Animation",
+      "Kids film"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003469/poster/lg/1/movie&uuid=CB05330F-1F0E-4EA7-8C53-20C527CFECD7"
+  },
+  "la-la-land-10th-anniversary-48523": {
+    "title": "La La Land ( 10th Anniversary)",
+    "slug": "la-la-land-10th-anniversary-48523",
+    "releaseAt": "2026-12-17",
+    "genres": [
+      "Musical"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00002878/poster/lg/3/movie&uuid=2C5895FF-6B1B-4BC7-9834-5A0407B1DC48"
   },
   "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-55628": {
     "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
@@ -50,15 +59,6 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003333/poster/lg/1/movie&uuid=EB22B7A6-BBA5-4467-AE9F-B7C85553603E"
   },
-  "la-la-land-10th-anniversary-48523": {
-    "title": "La La Land ( 10th Anniversary)",
-    "slug": "la-la-land-10th-anniversary-48523",
-    "releaseAt": "2026-12-17",
-    "genres": [
-      "Musical"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00002878/poster/lg/3/movie&uuid=2C5895FF-6B1B-4BC7-9834-5A0407B1DC48"
-  },
   "violette-56770": {
     "title": "Violette",
     "slug": "violette-56770",
@@ -67,15 +67,6 @@
       "Drama"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003720/poster/lg/1/movie&uuid=0BBF0EE4-0596-48BC-AD52-FF6F2614203A"
-  },
-  "are-we-alone-56163": {
-    "title": "Are We Alone?",
-    "slug": "are-we-alone-56163",
-    "releaseAt": "2026-11-03",
-    "genres": [
-      "Documentary"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003699/poster/lg/3/movie&uuid=7A9A9EF8-1641-4901-B19A-F7FDF6434B4A"
   },
   "the-angry-birds-movie-3-ov-57020": {
     "title": "The Angry Birds Movie 3 (OV)",
@@ -88,6 +79,26 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003742/poster/lg/3/movie&uuid=AF3C50A9-E26E-47CF-880F-FA4FC311FE7D"
   },
+  "george-michael-the-faith-tour-54969": {
+    "title": "George Michael - The Faith Tour",
+    "slug": "george-michael-the-faith-tour-54969",
+    "releaseAt": "2026-11-05",
+    "genres": [
+      "Documentary",
+      "Music"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003554/poster/lg/2/movie&uuid=8A4B9D96-462C-4A2C-B19D-E74FAEDC8586"
+  },
+  "the-holiday-57012": {
+    "title": "The Holiday",
+    "slug": "the-holiday-57012",
+    "releaseAt": "2026-12-17",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003739/poster/lg/2/movie&uuid=F42B024D-AC17-408B-AE83-F3BD90F2EDD7"
+  },
   "coldplace-tribute-to-coldplay-parachutes-tour-50872": {
     "title": "Coldplace - Tribute to Coldplay Parachutes Tour",
     "slug": "coldplace-tribute-to-coldplay-parachutes-tour-50872",
@@ -97,15 +108,26 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003199/poster/lg/16/movie&uuid=C0B65C58-6AFB-4602-897C-D5F5A9FC0133"
   },
-  "sense-and-sensibility-50672": {
-    "title": "Sense and Sensibility",
-    "slug": "sense-and-sensibility-50672",
-    "releaseAt": "2026-10-15",
+  "i-play-rocky-56070": {
+    "title": "I Play Rocky",
+    "slug": "i-play-rocky-56070",
+    "releaseAt": "2026-11-19",
     "genres": [
-      "Drama",
-      "Romance"
+      "Biopic",
+      "Drama"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003165/poster/lg/3/movie&uuid=274A5F3F-D8F5-44A0-AFC4-37EC4654A63C"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003696/poster/lg/2/movie&uuid=4D061404-F970-45E8-93F0-C87073ABBA60"
+  },
+  "maatrubhumi-may-war-rest-in-peace-57220": {
+    "title": "Maatrubhumi: May War Rest in Peace",
+    "slug": "maatrubhumi-may-war-rest-in-peace-57220",
+    "releaseAt": "2026-12-04",
+    "genres": [
+      "Action",
+      "Bollywood",
+      "War"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003762/poster/lg/1/movie&uuid=62E42EF2-CFBC-4256-8017-46D49BB3DD82"
   },
   "andre-rieu-s-2027-summer-concert-57274": {
     "title": "Andr\u00e9 Rieu's 2027 Summer Concert",
@@ -122,6 +144,15 @@
     "releaseAt": "2027-02-06",
     "genres": [],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003388/poster/lg/1/movie&uuid=D7E464C6-A10C-4FA3-991F-55D94D96276A"
+  },
+  "are-we-alone-56163": {
+    "title": "Are We Alone?",
+    "slug": "are-we-alone-56163",
+    "releaseAt": "2026-11-03",
+    "genres": [
+      "Documentary"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003699/poster/lg/3/movie&uuid=7A9A9EF8-1641-4901-B19A-F7FDF6434B4A"
   },
   "ballet-la-bayadere-52960": {
     "title": "Ballet: La Bayadere",
@@ -164,16 +195,6 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003614/poster/lg/2/movie&uuid=6E2C0C4B-FA0D-4294-9820-D3D783D9066E"
   },
-  "george-michael-the-faith-tour-54969": {
-    "title": "George Michael - The Faith Tour",
-    "slug": "george-michael-the-faith-tour-54969",
-    "releaseAt": "2026-11-05",
-    "genres": [
-      "Documentary",
-      "Music"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003554/poster/lg/2/movie&uuid=8A4B9D96-462C-4A2C-B19D-E74FAEDC8586"
-  },
   "good-will-hunting-1997-44221": {
     "title": "Good Will Hunting (1997)",
     "slug": "good-will-hunting-1997-44221",
@@ -213,16 +234,6 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00002435/poster/lg/4/movie&uuid=571FDDE8-6791-403E-BB06-7B1201168A33"
   },
-  "i-play-rocky-56070": {
-    "title": "I Play Rocky",
-    "slug": "i-play-rocky-56070",
-    "releaseAt": "2026-11-19",
-    "genres": [
-      "Biopic",
-      "Drama"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003696/poster/lg/2/movie&uuid=4D061404-F970-45E8-93F0-C87073ABBA60"
-  },
   "king-57219": {
     "title": "King",
     "slug": "king-57219",
@@ -242,17 +253,6 @@
       "Drama"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003492/poster/lg/1/movie&uuid=8C065EF7-038A-4B15-B2AC-C96603F90A23"
-  },
-  "maatrubhumi-may-war-rest-in-peace-57220": {
-    "title": "Maatrubhumi: May War Rest in Peace",
-    "slug": "maatrubhumi-may-war-rest-in-peace-57220",
-    "releaseAt": "2026-12-04",
-    "genres": [
-      "Action",
-      "Bollywood",
-      "War"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003762/poster/lg/1/movie&uuid=62E42EF2-CFBC-4256-8017-46D49BB3DD82"
   },
   "met-opera-2026-27-samson-et-dalila-52697": {
     "title": "Met Opera 2026-27: Samson et Dalila",
@@ -330,6 +330,17 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003354/poster/lg/1/movie&uuid=805E1F40-11B5-4943-AE69-E18644B235A3"
   },
+  "rafadan-tayfa-gordion-57184": {
+    "title": "Rafadan Tayfa: Gordion",
+    "slug": "rafadan-tayfa-gordion-57184",
+    "releaseAt": "2026-12-24",
+    "genres": [
+      "Animation",
+      "Kids film",
+      "Turkish film"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003757/poster/lg/1/movie&uuid=4AA3B87D-5CB6-468A-8C18-5742A4DE1D9C"
+  },
   "ramayana-55571": {
     "title": "Ramayana",
     "slug": "ramayana-55571",
@@ -358,16 +369,6 @@
       "Comedy"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00001917/poster/lg/2/movie&uuid=12B995FE-CC9C-475B-8A1D-D2FD1C609550"
-  },
-  "the-holiday-57012": {
-    "title": "The Holiday",
-    "slug": "the-holiday-57012",
-    "releaseAt": "2026-12-17",
-    "genres": [
-      "Comedy",
-      "Romance"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003739/poster/lg/2/movie&uuid=F42B024D-AC17-408B-AE83-F3BD90F2EDD7"
   },
   "thelma-louise-1991-41416": {
     "title": "Thelma & Louise (1991)",
@@ -404,7 +405,7 @@
       "Drama",
       "Romance"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003779/poster/lg/1/movie&uuid=A26E7E6A-E7F5-4801-B8B6-1FA2D1C9FD93"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003779/poster/lg/2/movie&uuid=BC1FA1FE-9DE9-4BBF-8497-747511EF3819"
   },
   "thunder-from-down-under-2027-52619": {
     "title": "Thunder from Down Under 2027",
@@ -430,6 +431,15 @@
       "Animation"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003782/poster/lg/1/movie&uuid=440D8540-EED7-418E-B993-54A630478F61"
+  },
+  "wild-2014-41561": {
+    "title": "Wild (2014)",
+    "slug": "wild-2014-41561",
+    "releaseAt": "2027-01-14",
+    "genres": [
+      "Drama"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00000675/poster/lg/2/movie&uuid=1712EFDD-9CAF-4F3C-BA1D-750870546AD3"
   },
   "you-can-see-everything-56945": {
     "title": "You Can See Everything",
