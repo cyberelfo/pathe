@@ -9,16 +9,6 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003469/poster/lg/1/movie&uuid=CB05330F-1F0E-4EA7-8C53-20C527CFECD7"
   },
-  "the-holiday-57012": {
-    "title": "The Holiday",
-    "slug": "the-holiday-57012",
-    "releaseAt": "2026-12-17",
-    "genres": [
-      "Comedy",
-      "Romance"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003739/poster/lg/2/movie&uuid=F42B024D-AC17-408B-AE83-F3BD90F2EDD7"
-  },
   "angry-birds-3-nl-49947": {
     "title": "Angry Birds 3 (NL)",
     "slug": "angry-birds-3-nl-49947",
@@ -30,15 +20,25 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003080/poster/lg/3/movie&uuid=B0D3A765-97E8-45D0-9C4F-7A60B95B6B62"
   },
-  "sense-and-sensibility-50672": {
-    "title": "Sense and Sensibility",
-    "slug": "sense-and-sensibility-50672",
-    "releaseAt": "2026-10-15",
+  "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-55628": {
+    "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
+    "slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-55628",
+    "releaseAt": "2026-11-21",
     "genres": [
-      "Drama",
+      "Animation",
+      "Kids film"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003684/poster/lg/1/movie&uuid=4D9E2835-6B94-41B7-9A78-FAAEDA957F08"
+  },
+  "2-aile-arasinda-56822": {
+    "title": "2 Aile Arasinda",
+    "slug": "2-aile-arasinda-56822",
+    "releaseAt": "2026-12-03",
+    "genres": [
+      "Comedy",
       "Romance"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003165/poster/lg/3/movie&uuid=274A5F3F-D8F5-44A0-AFC4-37EC4654A63C"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003726/poster/lg/1/movie&uuid=55471B48-7A89-42C8-AD18-88D3B244A35E"
   },
   "laatbloeier-51994": {
     "title": "Laatbloeier",
@@ -49,16 +49,6 @@
       "Drama"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003333/poster/lg/1/movie&uuid=EB22B7A6-BBA5-4467-AE9F-B7C85553603E"
-  },
-  "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-55628": {
-    "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
-    "slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-55628",
-    "releaseAt": "2026-11-21",
-    "genres": [
-      "Animation",
-      "Kids film"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003684/poster/lg/1/movie&uuid=4D9E2835-6B94-41B7-9A78-FAAEDA957F08"
   },
   "la-la-land-10th-anniversary-48523": {
     "title": "La La Land ( 10th Anniversary)",
@@ -78,34 +68,6 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003720/poster/lg/1/movie&uuid=0BBF0EE4-0596-48BC-AD52-FF6F2614203A"
   },
-  "2-aile-arasinda-56822": {
-    "title": "2 Aile Arasinda",
-    "slug": "2-aile-arasinda-56822",
-    "releaseAt": "2026-12-03",
-    "genres": [
-      "Comedy",
-      "Romance"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003726/poster/lg/1/movie&uuid=55471B48-7A89-42C8-AD18-88D3B244A35E"
-  },
-  "maatrubhumi-may-war-rest-in-peace-57220": {
-    "title": "Maatrubhumi: May War Rest in Peace",
-    "slug": "maatrubhumi-may-war-rest-in-peace-57220",
-    "releaseAt": "2026-12-04",
-    "genres": [
-      "Action",
-      "Bollywood",
-      "War"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003762/poster/lg/1/movie&uuid=62E42EF2-CFBC-4256-8017-46D49BB3DD82"
-  },
-  "abba-gold-europe-xmas-show-met-afterparty-51959": {
-    "title": "Abba Gold Europe Xmas Show - met afterparty",
-    "slug": "abba-gold-europe-xmas-show-met-afterparty-51959",
-    "releaseAt": "2026-12-17",
-    "genres": [],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003324/poster/lg/1/movie&uuid=96373902-29D2-47E7-95BA-7A3F823A0E9B"
-  },
   "are-we-alone-56163": {
     "title": "Are We Alone?",
     "slug": "are-we-alone-56163",
@@ -114,23 +76,6 @@
       "Documentary"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003699/poster/lg/3/movie&uuid=7A9A9EF8-1641-4901-B19A-F7FDF6434B4A"
-  },
-  "george-michael-the-faith-tour-54969": {
-    "title": "George Michael - The Faith Tour",
-    "slug": "george-michael-the-faith-tour-54969",
-    "releaseAt": "2026-11-05",
-    "genres": [
-      "Documentary",
-      "Music"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003554/poster/lg/2/movie&uuid=8A4B9D96-462C-4A2C-B19D-E74FAEDC8586"
-  },
-  "nt-live-2026-fleabag-54772": {
-    "title": "NT Live 2026 \u2013 Fleabag",
-    "slug": "nt-live-2026-fleabag-54772",
-    "releaseAt": "2026-12-10",
-    "genres": [],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003523/poster/lg/2/movie&uuid=A8540714-62FC-41B0-92B9-8078255DDF15"
   },
   "the-angry-birds-movie-3-ov-57020": {
     "title": "The Angry Birds Movie 3 (OV)",
@@ -142,6 +87,25 @@
       "Comedy"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003742/poster/lg/3/movie&uuid=AF3C50A9-E26E-47CF-880F-FA4FC311FE7D"
+  },
+  "coldplace-tribute-to-coldplay-parachutes-tour-50872": {
+    "title": "Coldplace - Tribute to Coldplay Parachutes Tour",
+    "slug": "coldplace-tribute-to-coldplay-parachutes-tour-50872",
+    "releaseAt": "2026-12-18",
+    "genres": [
+      "Music"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003199/poster/lg/16/movie&uuid=C0B65C58-6AFB-4602-897C-D5F5A9FC0133"
+  },
+  "sense-and-sensibility-50672": {
+    "title": "Sense and Sensibility",
+    "slug": "sense-and-sensibility-50672",
+    "releaseAt": "2026-10-15",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003165/poster/lg/3/movie&uuid=274A5F3F-D8F5-44A0-AFC4-37EC4654A63C"
   },
   "andre-rieu-s-2027-summer-concert-57274": {
     "title": "Andr\u00e9 Rieu's 2027 Summer Concert",
@@ -191,15 +155,6 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003728/poster/lg/1/movie&uuid=F6C8E275-980A-44D8-8AA2-C807C98A0CB6"
   },
-  "coldplace-tribute-to-coldplay-parachutes-tour-50872": {
-    "title": "Coldplace - Tribute to Coldplay Parachutes Tour",
-    "slug": "coldplace-tribute-to-coldplay-parachutes-tour-50872",
-    "releaseAt": "2026-12-18",
-    "genres": [
-      "Music"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003199/poster/lg/16/movie&uuid=C0B65C58-6AFB-4602-897C-D5F5A9FC0133"
-  },
   "de-bovenburen-55364": {
     "title": "De bovenburen",
     "slug": "de-bovenburen-55364",
@@ -208,6 +163,16 @@
       "Romance"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003614/poster/lg/2/movie&uuid=6E2C0C4B-FA0D-4294-9820-D3D783D9066E"
+  },
+  "george-michael-the-faith-tour-54969": {
+    "title": "George Michael - The Faith Tour",
+    "slug": "george-michael-the-faith-tour-54969",
+    "releaseAt": "2026-11-05",
+    "genres": [
+      "Documentary",
+      "Music"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003554/poster/lg/2/movie&uuid=8A4B9D96-462C-4A2C-B19D-E74FAEDC8586"
   },
   "good-will-hunting-1997-44221": {
     "title": "Good Will Hunting (1997)",
@@ -226,6 +191,27 @@
       "Music"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003748/poster/lg/2/movie&uuid=D424BCAA-45D4-40A3-97E8-FA78F472408A"
+  },
+  "home-alone-44261": {
+    "title": "Home Alone",
+    "slug": "home-alone-44261",
+    "releaseAt": "2026-12-24",
+    "genres": [
+      "Comedy",
+      "Family film"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00002587/poster/lg/1/movie&uuid=05B51EF8-B403-4CDE-9B41-94769CF85AFD"
+  },
+  "home-alone-2-lost-in-new-york-44086": {
+    "title": "Home Alone 2: Lost in New York",
+    "slug": "home-alone-2-lost-in-new-york-44086",
+    "releaseAt": "1992-12-17",
+    "genres": [
+      "Adventure",
+      "Comedy",
+      "Family film"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00002435/poster/lg/4/movie&uuid=571FDDE8-6791-403E-BB06-7B1201168A33"
   },
   "i-play-rocky-56070": {
     "title": "I Play Rocky",
@@ -256,6 +242,17 @@
       "Drama"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003492/poster/lg/1/movie&uuid=8C065EF7-038A-4B15-B2AC-C96603F90A23"
+  },
+  "maatrubhumi-may-war-rest-in-peace-57220": {
+    "title": "Maatrubhumi: May War Rest in Peace",
+    "slug": "maatrubhumi-may-war-rest-in-peace-57220",
+    "releaseAt": "2026-12-04",
+    "genres": [
+      "Action",
+      "Bollywood",
+      "War"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003762/poster/lg/1/movie&uuid=62E42EF2-CFBC-4256-8017-46D49BB3DD82"
   },
   "met-opera-2026-27-samson-et-dalila-52697": {
     "title": "Met Opera 2026-27: Samson et Dalila",
@@ -361,6 +358,16 @@
       "Comedy"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00001917/poster/lg/2/movie&uuid=12B995FE-CC9C-475B-8A1D-D2FD1C609550"
+  },
+  "the-holiday-57012": {
+    "title": "The Holiday",
+    "slug": "the-holiday-57012",
+    "releaseAt": "2026-12-17",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003739/poster/lg/2/movie&uuid=F42B024D-AC17-408B-AE83-F3BD90F2EDD7"
   },
   "thelma-louise-1991-41416": {
     "title": "Thelma & Louise (1991)",
