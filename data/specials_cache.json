@@ -1,14 +1,4 @@
 {
-  "dikkie-dik-3-dikkie-dik-krijgt-bezoek-54468": {
-    "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
-    "slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-54468",
-    "releaseAt": "2026-12-16",
-    "genres": [
-      "Animation",
-      "Kids film"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003469/poster/lg/1/movie&uuid=CB05330F-1F0E-4EA7-8C53-20C527CFECD7"
-  },
   "angry-birds-3-nl-49947": {
     "title": "Angry Birds 3 (NL)",
     "slug": "angry-birds-3-nl-49947",
@@ -20,14 +10,15 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003080/poster/lg/3/movie&uuid=B0D3A765-97E8-45D0-9C4F-7A60B95B6B62"
   },
-  "la-la-land-10th-anniversary-48523": {
-    "title": "La La Land ( 10th Anniversary)",
-    "slug": "la-la-land-10th-anniversary-48523",
-    "releaseAt": "2026-12-17",
+  "dikkie-dik-3-dikkie-dik-krijgt-bezoek-54468": {
+    "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
+    "slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-54468",
+    "releaseAt": "2026-12-16",
     "genres": [
-      "Musical"
+      "Animation",
+      "Kids film"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00002878/poster/lg/3/movie&uuid=2C5895FF-6B1B-4BC7-9834-5A0407B1DC48"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003469/poster/lg/1/movie&uuid=CB05330F-1F0E-4EA7-8C53-20C527CFECD7"
   },
   "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-55628": {
     "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
@@ -39,6 +30,15 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003684/poster/lg/1/movie&uuid=4D9E2835-6B94-41B7-9A78-FAAEDA957F08"
   },
+  "la-la-land-10th-anniversary-48523": {
+    "title": "La La Land ( 10th Anniversary)",
+    "slug": "la-la-land-10th-anniversary-48523",
+    "releaseAt": "2026-12-17",
+    "genres": [
+      "Musical"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00002878/poster/lg/3/movie&uuid=2C5895FF-6B1B-4BC7-9834-5A0407B1DC48"
+  },
   "2-aile-arasinda-56822": {
     "title": "2 Aile Arasinda",
     "slug": "2-aile-arasinda-56822",
@@ -48,6 +48,16 @@
       "Romance"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003726/poster/lg/1/movie&uuid=55471B48-7A89-42C8-AD18-88D3B244A35E"
+  },
+  "laatbloeier-51994": {
+    "title": "Laatbloeier",
+    "slug": "laatbloeier-51994",
+    "releaseAt": "2026-11-12",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003333/poster/lg/1/movie&uuid=EB22B7A6-BBA5-4467-AE9F-B7C85553603E"
   },
   "the-holiday-57012": {
     "title": "The Holiday",
@@ -70,16 +80,6 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003742/poster/lg/3/movie&uuid=AF3C50A9-E26E-47CF-880F-FA4FC311FE7D"
   },
-  "i-play-rocky-56070": {
-    "title": "I Play Rocky",
-    "slug": "i-play-rocky-56070",
-    "releaseAt": "2026-11-19",
-    "genres": [
-      "Biopic",
-      "Drama"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003696/poster/lg/2/movie&uuid=4D061404-F970-45E8-93F0-C87073ABBA60"
-  },
   "violette-56770": {
     "title": "Violette",
     "slug": "violette-56770",
@@ -89,37 +89,25 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003720/poster/lg/1/movie&uuid=0BBF0EE4-0596-48BC-AD52-FF6F2614203A"
   },
-  "laatbloeier-51994": {
-    "title": "Laatbloeier",
-    "slug": "laatbloeier-51994",
-    "releaseAt": "2026-11-12",
-    "genres": [
-      "Comedy",
-      "Drama"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003333/poster/lg/1/movie&uuid=EB22B7A6-BBA5-4467-AE9F-B7C85553603E"
-  },
-  "maatrubhumi-may-war-rest-in-peace-57220": {
-    "title": "Maatrubhumi: May War Rest in Peace",
-    "slug": "maatrubhumi-may-war-rest-in-peace-57220",
-    "releaseAt": "2026-12-04",
-    "genres": [
-      "Action",
-      "Bollywood",
-      "War"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003762/poster/lg/1/movie&uuid=62E42EF2-CFBC-4256-8017-46D49BB3DD82"
-  },
-  "ramayana-55571": {
-    "title": "Ramayana",
-    "slug": "ramayana-55571",
+  "george-michael-the-faith-tour-54969": {
+    "title": "George Michael - The Faith Tour",
+    "slug": "george-michael-the-faith-tour-54969",
     "releaseAt": "2026-11-05",
     "genres": [
-      "Action",
-      "Adventure",
+      "Documentary",
+      "Music"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003554/poster/lg/2/movie&uuid=8A4B9D96-462C-4A2C-B19D-E74FAEDC8586"
+  },
+  "i-play-rocky-56070": {
+    "title": "I Play Rocky",
+    "slug": "i-play-rocky-56070",
+    "releaseAt": "2026-11-19",
+    "genres": [
+      "Biopic",
       "Drama"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003669/poster/lg/5/movie&uuid=B5987CBF-408B-4EBE-8408-7A4B7DB048E1"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003696/poster/lg/2/movie&uuid=4D061404-F970-45E8-93F0-C87073ABBA60"
   },
   "andre-rieu-s-2027-summer-concert-57274": {
     "title": "Andr\u00e9 Rieu's 2027 Summer Concert",
@@ -186,16 +174,6 @@
       "Romance"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003614/poster/lg/2/movie&uuid=6E2C0C4B-FA0D-4294-9820-D3D783D9066E"
-  },
-  "george-michael-the-faith-tour-54969": {
-    "title": "George Michael - The Faith Tour",
-    "slug": "george-michael-the-faith-tour-54969",
-    "releaseAt": "2026-11-05",
-    "genres": [
-      "Documentary",
-      "Music"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003554/poster/lg/2/movie&uuid=8A4B9D96-462C-4A2C-B19D-E74FAEDC8586"
   },
   "good-will-hunting-1997-44221": {
     "title": "Good Will Hunting (1997)",
@@ -422,6 +400,26 @@
       "Animation"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003782/poster/lg/1/movie&uuid=440D8540-EED7-418E-B993-54A630478F61"
+  },
+  "vergeet-ons-niet-terug-naar-de-molukken-57387": {
+    "title": "Vergeet ons niet, terug naar de Molukken",
+    "slug": "vergeet-ons-niet-terug-naar-de-molukken-57387",
+    "releaseAt": "2027-01-21",
+    "genres": [
+      "Documentary"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003784/poster/lg/1/movie&uuid=C7FABB93-3D12-4307-8386-BC48969754AC"
+  },
+  "violetta-villas-57346": {
+    "title": "Violetta Villas",
+    "slug": "violetta-villas-57346",
+    "releaseAt": "2027-01-01",
+    "genres": [
+      "Biopic",
+      "Drama",
+      "Polish film"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003781/poster/lg/1/movie&uuid=D4B26559-B74F-430B-8DEB-E11ECC87F463"
   },
   "werwulf-49596": {
     "title": "Werwulf",
