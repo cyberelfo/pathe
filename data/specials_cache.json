@@ -49,16 +49,6 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003726/poster/lg/1/movie&uuid=55471B48-7A89-42C8-AD18-88D3B244A35E"
   },
-  "laatbloeier-51994": {
-    "title": "Laatbloeier",
-    "slug": "laatbloeier-51994",
-    "releaseAt": "2026-11-12",
-    "genres": [
-      "Comedy",
-      "Drama"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003333/poster/lg/1/movie&uuid=EB22B7A6-BBA5-4467-AE9F-B7C85553603E"
-  },
   "the-holiday-57012": {
     "title": "The Holiday",
     "slug": "the-holiday-57012",
@@ -68,6 +58,16 @@
       "Romance"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003739/poster/lg/2/movie&uuid=F42B024D-AC17-408B-AE83-F3BD90F2EDD7"
+  },
+  "laatbloeier-51994": {
+    "title": "Laatbloeier",
+    "slug": "laatbloeier-51994",
+    "releaseAt": "2026-11-12",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003333/poster/lg/1/movie&uuid=EB22B7A6-BBA5-4467-AE9F-B7C85553603E"
   },
   "the-angry-birds-movie-3-ov-57020": {
     "title": "The Angry Birds Movie 3 (OV)",
@@ -89,15 +89,14 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003720/poster/lg/1/movie&uuid=0BBF0EE4-0596-48BC-AD52-FF6F2614203A"
   },
-  "george-michael-the-faith-tour-54969": {
-    "title": "George Michael - The Faith Tour",
-    "slug": "george-michael-the-faith-tour-54969",
-    "releaseAt": "2026-11-05",
+  "are-we-alone-56163": {
+    "title": "Are We Alone?",
+    "slug": "are-we-alone-56163",
+    "releaseAt": "2026-11-03",
     "genres": [
-      "Documentary",
-      "Music"
+      "Documentary"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003554/poster/lg/2/movie&uuid=8A4B9D96-462C-4A2C-B19D-E74FAEDC8586"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003699/poster/lg/3/movie&uuid=7A9A9EF8-1641-4901-B19A-F7FDF6434B4A"
   },
   "i-play-rocky-56070": {
     "title": "I Play Rocky",
@@ -124,15 +123,6 @@
     "releaseAt": "2027-02-06",
     "genres": [],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003388/poster/lg/1/movie&uuid=D7E464C6-A10C-4FA3-991F-55D94D96276A"
-  },
-  "are-we-alone-56163": {
-    "title": "Are We Alone?",
-    "slug": "are-we-alone-56163",
-    "releaseAt": "2026-11-03",
-    "genres": [
-      "Documentary"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003699/poster/lg/3/movie&uuid=7A9A9EF8-1641-4901-B19A-F7FDF6434B4A"
   },
   "ballet-la-bayadere-52960": {
     "title": "Ballet: La Bayadere",
@@ -175,6 +165,16 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003614/poster/lg/2/movie&uuid=6E2C0C4B-FA0D-4294-9820-D3D783D9066E"
   },
+  "george-michael-the-faith-tour-54969": {
+    "title": "George Michael - The Faith Tour",
+    "slug": "george-michael-the-faith-tour-54969",
+    "releaseAt": "2026-11-05",
+    "genres": [
+      "Documentary",
+      "Music"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003554/poster/lg/2/movie&uuid=8A4B9D96-462C-4A2C-B19D-E74FAEDC8586"
+  },
   "good-will-hunting-1997-44221": {
     "title": "Good Will Hunting (1997)",
     "slug": "good-will-hunting-1997-44221",
@@ -213,6 +213,16 @@
       "Family film"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00002435/poster/lg/4/movie&uuid=571FDDE8-6791-403E-BB06-7B1201168A33"
+  },
+  "ink-55320": {
+    "title": "Ink",
+    "slug": "ink-55320",
+    "releaseAt": "2027-01-07",
+    "genres": [
+      "Biopic",
+      "Drama"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003599/poster/lg/1/movie&uuid=A85FF800-52F8-410E-8CB4-AA23D6500277"
   },
   "king-57219": {
     "title": "King",
@@ -255,7 +265,7 @@
     "slug": "opera-la-fanciulla-del-west-52698",
     "releaseAt": "2027-01-23",
     "genres": [],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003412/poster/lg/10/movie&uuid=83E830EC-34F5-4A50-A89E-5D192D742A40"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003412/poster/lg/11/movie&uuid=9E3D7390-24FA-444B-B1B6-C6BA50670BA6"
   },
   "opera-manon-52700": {
     "title": "Opera: Manon",
@@ -283,7 +293,7 @@
     "slug": "opera-silent-night-52699",
     "releaseAt": "2027-03-20",
     "genres": [],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003413/poster/lg/2/movie&uuid=1C8007B6-2F60-4BE6-8A3A-A64B3A1B5292"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003413/poster/lg/3/movie&uuid=289A14DB-9550-4263-9790-B41F5A256CE5"
   },
   "opera-tosca-38674": {
     "title": "Opera: Tosca",
@@ -429,7 +439,7 @@
       "Horror",
       "Thriller"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003033/poster/lg/3/movie&uuid=21DA1A9A-D93F-4437-9618-EB09DBB9FFDE"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003033/poster/lg/4/movie&uuid=EFBD170A-2BF2-4D2A-9E1C-34879A566A18"
   },
   "wild-2014-41561": {
     "title": "Wild (2014)",
