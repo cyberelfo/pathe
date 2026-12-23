@@ -1,4 +1,14 @@
 {
+  "dikkie-dik-3-dikkie-dik-krijgt-bezoek-54468": {
+    "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
+    "slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-54468",
+    "releaseAt": "2026-12-16",
+    "genres": [
+      "Animation",
+      "Kids film"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003469/poster/lg/1/movie&uuid=CB05330F-1F0E-4EA7-8C53-20C527CFECD7"
+  },
   "angry-birds-3-nl-49947": {
     "title": "Angry Birds 3 (NL)",
     "slug": "angry-birds-3-nl-49947",
@@ -10,26 +20,6 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003080/poster/lg/3/movie&uuid=B0D3A765-97E8-45D0-9C4F-7A60B95B6B62"
   },
-  "dikkie-dik-3-dikkie-dik-krijgt-bezoek-54468": {
-    "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
-    "slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-54468",
-    "releaseAt": "2026-12-16",
-    "genres": [
-      "Animation",
-      "Kids film"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003469/poster/lg/1/movie&uuid=CB05330F-1F0E-4EA7-8C53-20C527CFECD7"
-  },
-  "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-55628": {
-    "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
-    "slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-55628",
-    "releaseAt": "2026-11-21",
-    "genres": [
-      "Animation",
-      "Kids film"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003684/poster/lg/1/movie&uuid=4D9E2835-6B94-41B7-9A78-FAAEDA957F08"
-  },
   "la-la-land-10th-anniversary-48523": {
     "title": "La La Land ( 10th Anniversary)",
     "slug": "la-la-land-10th-anniversary-48523",
@@ -38,6 +28,16 @@
       "Musical"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00002878/poster/lg/3/movie&uuid=2C5895FF-6B1B-4BC7-9834-5A0407B1DC48"
+  },
+  "home-alone-44261": {
+    "title": "Home Alone",
+    "slug": "home-alone-44261",
+    "releaseAt": "2026-12-24",
+    "genres": [
+      "Comedy",
+      "Family film"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00002587/poster/lg/1/movie&uuid=05B51EF8-B403-4CDE-9B41-94769CF85AFD"
   },
   "2-aile-arasinda-56822": {
     "title": "2 Aile Arasinda",
@@ -49,25 +49,15 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003726/poster/lg/1/movie&uuid=55471B48-7A89-42C8-AD18-88D3B244A35E"
   },
-  "the-holiday-57012": {
-    "title": "The Holiday",
-    "slug": "the-holiday-57012",
-    "releaseAt": "2026-12-17",
+  "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-55628": {
+    "title": "Feestelijk Plezier met Peppa: De Bioscoopbelevenis",
+    "slug": "feestelijk-plezier-met-peppa-de-bioscoopbelevenis-55628",
+    "releaseAt": "2026-11-21",
     "genres": [
-      "Comedy",
-      "Romance"
+      "Animation",
+      "Kids film"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003739/poster/lg/2/movie&uuid=F42B024D-AC17-408B-AE83-F3BD90F2EDD7"
-  },
-  "laatbloeier-51994": {
-    "title": "Laatbloeier",
-    "slug": "laatbloeier-51994",
-    "releaseAt": "2026-11-12",
-    "genres": [
-      "Comedy",
-      "Drama"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003333/poster/lg/1/movie&uuid=EB22B7A6-BBA5-4467-AE9F-B7C85553603E"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003684/poster/lg/1/movie&uuid=4D9E2835-6B94-41B7-9A78-FAAEDA957F08"
   },
   "the-angry-birds-movie-3-ov-57020": {
     "title": "The Angry Birds Movie 3 (OV)",
@@ -89,14 +79,36 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003720/poster/lg/1/movie&uuid=0BBF0EE4-0596-48BC-AD52-FF6F2614203A"
   },
-  "are-we-alone-56163": {
-    "title": "Are We Alone?",
-    "slug": "are-we-alone-56163",
-    "releaseAt": "2026-11-03",
+  "laatbloeier-51994": {
+    "title": "Laatbloeier",
+    "slug": "laatbloeier-51994",
+    "releaseAt": "2026-11-12",
     "genres": [
-      "Documentary"
+      "Comedy",
+      "Drama"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003699/poster/lg/3/movie&uuid=7A9A9EF8-1641-4901-B19A-F7FDF6434B4A"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003333/poster/lg/1/movie&uuid=EB22B7A6-BBA5-4467-AE9F-B7C85553603E"
+  },
+  "rafadan-tayfa-gordion-57184": {
+    "title": "Rafadan Tayfa: Gordion",
+    "slug": "rafadan-tayfa-gordion-57184",
+    "releaseAt": "2026-12-24",
+    "genres": [
+      "Animation",
+      "Kids film",
+      "Turkish film"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003757/poster/lg/1/movie&uuid=4AA3B87D-5CB6-468A-8C18-5742A4DE1D9C"
+  },
+  "george-michael-the-faith-tour-54969": {
+    "title": "George Michael - The Faith Tour",
+    "slug": "george-michael-the-faith-tour-54969",
+    "releaseAt": "2026-11-05",
+    "genres": [
+      "Documentary",
+      "Music"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003554/poster/lg/2/movie&uuid=8A4B9D96-462C-4A2C-B19D-E74FAEDC8586"
   },
   "i-play-rocky-56070": {
     "title": "I Play Rocky",
@@ -107,6 +119,46 @@
       "Drama"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003696/poster/lg/2/movie&uuid=4D061404-F970-45E8-93F0-C87073ABBA60"
+  },
+  "king-57219": {
+    "title": "King",
+    "slug": "king-57219",
+    "releaseAt": "2026-12-24",
+    "genres": [
+      "Action",
+      "Bollywood",
+      "Drama"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003761/poster/lg/1/movie&uuid=7854DB41-AEFC-4DEE-B035-D83CB01289A8"
+  },
+  "the-holiday-57012": {
+    "title": "The Holiday",
+    "slug": "the-holiday-57012",
+    "releaseAt": "2026-12-17",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003739/poster/lg/2/movie&uuid=F42B024D-AC17-408B-AE83-F3BD90F2EDD7"
+  },
+  "you-can-see-everything-56945": {
+    "title": "You Can See Everything",
+    "slug": "you-can-see-everything-56945",
+    "releaseAt": "2027-01-07",
+    "genres": [
+      "Documentary"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003735/poster/lg/1/movie&uuid=EDECD96E-EBBB-4586-BE92-45B1E8AFC5D5"
+  },
+  "130-jaar-film-in-den-haag-euro-cinema-57422": {
+    "title": "130 jaar film in Den Haag: Euro Cinema",
+    "slug": "130-jaar-film-in-den-haag-euro-cinema-57422",
+    "releaseAt": "2026-01-18",
+    "genres": [
+      "Documentary",
+      "Dutch"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003787/poster/lg/1/movie&uuid=189A3758-0A85-4934-AE80-FD50B01D70AB"
   },
   "andre-rieu-s-2027-summer-concert-57274": {
     "title": "Andr\u00e9 Rieu's 2027 Summer Concert",
@@ -123,6 +175,15 @@
     "releaseAt": "2027-02-06",
     "genres": [],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003388/poster/lg/1/movie&uuid=D7E464C6-A10C-4FA3-991F-55D94D96276A"
+  },
+  "are-we-alone-56163": {
+    "title": "Are We Alone?",
+    "slug": "are-we-alone-56163",
+    "releaseAt": "2026-11-03",
+    "genres": [
+      "Documentary"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003699/poster/lg/3/movie&uuid=7A9A9EF8-1641-4901-B19A-F7FDF6434B4A"
   },
   "ballet-la-bayadere-52960": {
     "title": "Ballet: La Bayadere",
@@ -165,16 +226,6 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003614/poster/lg/2/movie&uuid=6E2C0C4B-FA0D-4294-9820-D3D783D9066E"
   },
-  "george-michael-the-faith-tour-54969": {
-    "title": "George Michael - The Faith Tour",
-    "slug": "george-michael-the-faith-tour-54969",
-    "releaseAt": "2026-11-05",
-    "genres": [
-      "Documentary",
-      "Music"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003554/poster/lg/2/movie&uuid=8A4B9D96-462C-4A2C-B19D-E74FAEDC8586"
-  },
   "good-will-hunting-1997-44221": {
     "title": "Good Will Hunting (1997)",
     "slug": "good-will-hunting-1997-44221",
@@ -192,16 +243,6 @@
       "Music"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003748/poster/lg/2/movie&uuid=D424BCAA-45D4-40A3-97E8-FA78F472408A"
-  },
-  "home-alone-44261": {
-    "title": "Home Alone",
-    "slug": "home-alone-44261",
-    "releaseAt": "2026-12-24",
-    "genres": [
-      "Comedy",
-      "Family film"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00002587/poster/lg/1/movie&uuid=05B51EF8-B403-4CDE-9B41-94769CF85AFD"
   },
   "home-alone-2-lost-in-new-york-44086": {
     "title": "Home Alone 2: Lost in New York",
@@ -223,17 +264,6 @@
       "Drama"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003599/poster/lg/1/movie&uuid=A85FF800-52F8-410E-8CB4-AA23D6500277"
-  },
-  "king-57219": {
-    "title": "King",
-    "slug": "king-57219",
-    "releaseAt": "2026-12-24",
-    "genres": [
-      "Action",
-      "Bollywood",
-      "Drama"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003761/poster/lg/1/movie&uuid=7854DB41-AEFC-4DEE-B035-D83CB01289A8"
   },
   "la-bola-negra-54544": {
     "title": "La Bola Negra",
@@ -320,17 +350,6 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003354/poster/lg/1/movie&uuid=805E1F40-11B5-4943-AE69-E18644B235A3"
   },
-  "rafadan-tayfa-gordion-57184": {
-    "title": "Rafadan Tayfa: Gordion",
-    "slug": "rafadan-tayfa-gordion-57184",
-    "releaseAt": "2026-12-24",
-    "genres": [
-      "Animation",
-      "Kids film",
-      "Turkish film"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003757/poster/lg/1/movie&uuid=4AA3B87D-5CB6-468A-8C18-5742A4DE1D9C"
-  },
   "the-animals-friends-last-farewell-tour-2027-52622": {
     "title": "The Animals & Friends: Last Farewell Tour 2027",
     "slug": "the-animals-friends-last-farewell-tour-2027-52622",
@@ -358,6 +377,15 @@
       "Drama"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00000673/poster/lg/2/movie&uuid=BF171ADC-6346-474F-B70B-50EFD7F2C69C"
+  },
+  "the-mule-57425": {
+    "title": "The Mule",
+    "slug": "the-mule-57425",
+    "releaseAt": "2027-01-03",
+    "genres": [
+      "Drama"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003788/poster/lg/1/movie&uuid=91B87CF1-73F4-4C07-A739-3A7FF8693E84"
   },
   "the-music-of-live-aid-2027-52618": {
     "title": "The Music Of Live Aid 2027",
@@ -402,6 +430,15 @@
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00003391/poster/lg/1/movie&uuid=57282C2D-D09D-48AF-80BE-738220E6C1C1"
   },
+  "unforgiven-1992-41876": {
+    "title": "Unforgiven (1992)",
+    "slug": "unforgiven-1992-41876",
+    "releaseAt": "2027-01-03",
+    "genres": [
+      "Western"
+    ],
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00000900/poster/lg/1/movie&uuid=F12592B5-12FA-4A37-8409-F5F27EABF021"
+  },
   "up-ov-57347": {
     "title": "Up (OV)",
     "slug": "up-ov-57347",
@@ -409,7 +446,7 @@
     "genres": [
       "Animation"
     ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003782/poster/lg/1/movie&uuid=440D8540-EED7-418E-B993-54A630478F61"
+    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003782/poster/lg/2/movie&uuid=F7EB7396-4B33-47D7-85A6-39A4795FA09D"
   },
   "vergeet-ons-niet-terug-naar-de-molukken-57387": {
     "title": "Vergeet ons niet, terug naar de Molukken",
@@ -449,14 +486,5 @@
       "Drama"
     ],
     "posterUrl": "https://media.pathe.nl/movie/alex/HO00000675/poster/lg/2/movie&uuid=1712EFDD-9CAF-4F3C-BA1D-750870546AD3"
-  },
-  "you-can-see-everything-56945": {
-    "title": "You Can See Everything",
-    "slug": "you-can-see-everything-56945",
-    "releaseAt": "2027-01-07",
-    "genres": [
-      "Documentary"
-    ],
-    "posterUrl": "https://media.pathe.nl/movie/alex/HO00003735/poster/lg/1/movie&uuid=EDECD96E-EBBB-4586-BE92-45B1E8AFC5D5"
   }
 }
